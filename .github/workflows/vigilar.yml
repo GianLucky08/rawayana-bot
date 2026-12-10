@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write             # para guardar state.json (la memoria del bot)
+  actions: write              # para programar la siguiente revisión
 
 concurrency:
   group: vigilar
@@ -45,3 +46,9 @@ jobs:
             git pull --rebase
             git push
           fi
+
+      - name: Programar la siguiente revisión
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run vigilar.yml --ref main
