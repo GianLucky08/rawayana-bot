@@ -124,8 +124,8 @@
    "nombre": "El Universal"
   },
   "rss_La Patilla": {
-   "error": null,
-   "fallos": 0,
+   "error": "bloqueado por Cloudflare",
+   "fallos": 1,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -201,7 +201,7 @@
   }
  },
  "tg_offset": 280918096,
- "ultimo_ok": 29,
+ "ultimo_ok": 28,
  "ultimo_total": 32,
  "vistos": {
   "rss:despliegan cartel de rawayana por los conciertos dónde es el after en caracas": {
