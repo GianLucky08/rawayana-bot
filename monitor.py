@@ -325,11 +325,11 @@ def chat_ids():
 
 
 def enviar(texto):
-    if SECO or not os.environ.get("TELEGRAM_TOKEN"):
+    if SECO or not (os.environ.get("TELEGRAM_TOKEN") or os.environ.get("WHATSAPP_DESTINOS")):
         print("\n----- MENSAJE -----\n" + re.sub(r"<[^>]+>", "", texto) + "\n-------------------")
         return
-    token = os.environ["TELEGRAM_TOKEN"]
-    for cid in chat_ids():
+    token = os.environ.get("TELEGRAM_TOKEN")
+    for cid in (chat_ids() if token else []):
         for intento in range(3):
             try:
                 r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=20, json={
@@ -341,6 +341,53 @@ def enviar(texto):
             except requests.RequestException as e:
                 print("Error enviando a Telegram:", e)
             time.sleep(2)
+    for tel, key in destinos_whatsapp():
+        enviar_whatsapp(tel, key, texto)
+
+
+# ---------------------------------------------------------------------------
+# WhatsApp (CallMeBot). Secreto WHATSAPP_DESTINOS = "+58412XXXXXXX:APIKEY,+58414YYYYYYY:APIKEY"
+# ---------------------------------------------------------------------------
+def destinos_whatsapp():
+    out = []
+    for par in os.environ.get("WHATSAPP_DESTINOS", "").split(","):
+        par = par.strip()
+        if ":" in par:
+            tel, key = par.rsplit(":", 1)
+            out.append((tel.strip().replace(" ", ""), key.strip()))
+    return out
+
+
+def a_whatsapp(texto):
+    t = re.sub(r"</?b>", "*", texto)          # negritas de WhatsApp
+    return html.unescape(re.sub(r"<[^>]+>", "", t))
+
+
+def enviar_whatsapp(tel, key, texto):
+    for intento in range(2):
+        try:
+            r = requests.get("https://api.callmebot.com/whatsapp.php", timeout=40,
+                             params={"phone": tel, "text": a_whatsapp(texto)[:3000], "apikey": key})
+            if r.status_code == 200:
+                return
+            print("WhatsApp respondió", r.status_code)
+        except requests.RequestException as e:
+            print("Error enviando a WhatsApp:", type(e).__name__)
+        time.sleep(5)
+
+
+def saludar_whatsapp_nuevos(st):
+    """Bienvenida a cada número de WhatsApp nuevo. En state.json solo se guarda un hash (el repo es público)."""
+    saludados = st.setdefault("wa_saludados", [])
+    for tel, key in destinos_whatsapp():
+        h = hashlib.sha1(tel.encode()).hexdigest()[:12]
+        if h in saludados:
+            continue
+        enviar_whatsapp(tel, key, f"🤖 <b>Alertas de Rawayana activadas</b>\n🎸 {C.FECHAS}\n\n"
+                                  "Te escribiré por aquí con ✅ si la venta aparece en una fuente oficial "
+                                  "(ticketera, banda o productora) y ⚠️ si solo lo dice la prensa. "
+                                  "También te llegará un resumen diario a las 8 pm.")
+        saludados.append(h)
 
 
 def leer_comandos(st, espera=0):
@@ -505,6 +552,7 @@ def revisar(st):
         enviar("\n".join(lineas))
 
     procesar(st, hallazgos)
+    saludar_whatsapp_nuevos(st)
 
     st["ultimo_ok"], st["ultimo_total"] = ok, len(fuentes)
     hoy = datetime.now(VE)
