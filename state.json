@@ -1,6 +1,6 @@
 {
  "conteos": {
-  "cusica_home": 0,
+  "cusica_home": 1,
   "dondeeselafter": 0,
   "dondeeselafter_tour": 0,
   "liveri_home": 0,
@@ -15,10 +15,7 @@
  },
  "inicio": "2026-12-10T14:37:57.572675+00:00",
  "noticias_resumen": [],
- "pendiente": {
-  "avisado_timeout": true,
-  "t": "2026-12-10T14:48:46.430601+00:00"
- },
+ "pendiente": null,
  "probables": {
   "https://cusica.com/products/donde-es-el-after": false,
   "https://cusica.com/products/rawayana": false,
@@ -205,6 +202,13 @@
  "ultimo_ok": 29,
  "ultimo_total": 32,
  "vistos": {
+  "pagina:cusica_home:1": {
+   "estado": null,
+   "nivel": "fuerte",
+   "t": "2026-12-10T22:15:36.441859+00:00",
+   "titulo": "Apareció «rawayana» en la página (0 → 1 menciones)",
+   "url": "https://cusica.com/"
+  },
   "rss:conoce el precio de las entradas al concierto de rawayana en caracas primera edición col": {
    "estado": null,
    "nivel": "prensa",
