@@ -19,6 +19,7 @@ import html
 import json
 import os
 import re
+import subprocess
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -400,6 +401,7 @@ def leer_comandos(st, espera=0):
                          params={"offset": st.get("tg_offset", 0), "timeout": espera}).json()
     except Exception as e:
         print("No pude leer comandos:", type(e).__name__)
+        time.sleep(5)
         return
     if not r.get("ok"):
         print("getUpdates respondió:", str(r)[:200])
@@ -424,6 +426,9 @@ def leer_comandos(st, espera=0):
 def escuchar(st, segundos):
     """Se queda atento a los comandos de Telegram durante 'segundos' (respuesta casi inmediata)."""
     fin = time.time() + segundos
+    if SECO or not os.environ.get("TELEGRAM_TOKEN"):
+        time.sleep(segundos)
+        return
     while time.time() < fin - 5:
         leer_comandos(st, espera=int(min(50, fin - time.time())))
 
@@ -574,6 +579,26 @@ def cargar():
 
 def guardar(st):
     STATE_FILE.write_text(json.dumps(st, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    if os.environ.get("GITHUB_ACTIONS"):
+        subir_memoria()
+
+
+def subir_memoria():
+    """En GitHub Actions: guarda state.json en el repo después de cada vuelta (si cambió)."""
+    def git(*args):
+        return subprocess.run(["git", *args], cwd=STATE_FILE.parent, capture_output=True, text=True)
+    git("config", "user.name", "rawayana-bot")
+    git("config", "user.email", "rawayana-bot@users.noreply.github.com")
+    git("add", "state.json")
+    if git("diff", "--cached", "--quiet").returncode == 0:
+        return
+    git("commit", "-m", "estado del bot")
+    for _ in range(3):
+        git("pull", "--rebase", "-X", "theirs")
+        if git("push").returncode == 0:
+            return
+        time.sleep(5)
+    print("No pude subir state.json (se reintenta en la próxima vuelta)")
 
 
 def main():
@@ -592,6 +617,8 @@ def main():
         return
     if not SECO and not (os.environ.get("TELEGRAM_TOKEN") and chat_ids()):
         print("Falta TELEGRAM_TOKEN o TELEGRAM_CHAT_ID; imprimo los avisos en pantalla.")
+    duracion = int(os.environ.get("DURACION_MAX_MIN", "0")) * 60
+    inicio = time.time()
     while True:
         st = cargar()
         revisar(st)
@@ -600,7 +627,10 @@ def main():
         if espera > 0:
             escuchar(st, max(60, espera))   # contesta comandos al instante mientras espera
             guardar(st)
-        if not a.loop:
+        if a.loop:
+            continue
+        # En GitHub: una sola ejecución da varias vueltas durante DURACION_MAX_MIN minutos
+        if not duracion or time.time() - inicio + espera + 120 > duracion:
             break
 
 
