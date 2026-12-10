@@ -112,8 +112,8 @@
    "nombre": "El Diario"
   },
   "rss_El Pitazo": {
-   "error": "HTTP 502",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
@@ -133,8 +133,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": "HTTP 502",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -200,7 +200,7 @@
   }
  },
  "tg_offset": 280918099,
- "ultimo_ok": 27,
+ "ultimo_ok": 29,
  "ultimo_total": 32,
  "vistos": {
   "pagina:cusica_home:1": {
