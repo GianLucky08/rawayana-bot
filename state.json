@@ -57,8 +57,8 @@
    "nombre": "dondeeselafter.com/tour"
   },
   "gnews_0": {
-   "error": "HTTP 429",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Google News #1"
   },
   "gnews_1": {
@@ -67,8 +67,8 @@
    "nombre": "Google News #2"
   },
   "gnews_2": {
-   "error": "HTTP 429",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Google News #3"
   },
   "gnews_3": {
@@ -134,8 +134,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 502",
+   "fallos": 1,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -201,7 +201,7 @@
   }
  },
  "tg_offset": 280918095,
- "ultimo_ok": 27,
+ "ultimo_ok": 28,
  "ultimo_total": 32,
  "vistos": {
   "rss:despliegan cartel de rawayana por los conciertos dónde es el after en caracas": {
