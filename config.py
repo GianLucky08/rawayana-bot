@@ -22,7 +22,7 @@ VENTA = (r"entradas|boletos|tickets?|preventa|pre-venta|venta|precios?|"
 DOMINIOS_OFICIALES = [
     "ticketplate.com", "ticketmundo.com.ve", "ticketmundo.com", "ticketmundo.live",
     "mitickera.com", "passline.com", "liveri.com.ve", "liveritickets.com",
-    "dondeeselafter.com", "rawayana.com", "seated.com", "cusica.com",
+    "dondeeselafter.com", "rawayana.com", "seated.com", "cusica.com", "banesco.com",
 ]
 
 # Fechas anunciadas (para el mensaje)
@@ -53,9 +53,18 @@ PAGINAS = {
     "passline_ve": ("Passline (portada)", "https://www.passline.com/", ARTISTA, "media"),
     "ticketplate_home": ("Ticketplate (portada)", "https://www.ticketplate.com/", ARTISTA, "media"),
     "cusica_home": ("Cusica (portada)", "https://cusica.com/", ARTISTA, "media"),
+    "banesco_home": ("Banesco (portada)", "https://www.banesco.com/", ARTISTA, "media"),
     "rawayana_com": ("rawayana.com", "https://www.rawayana.com/", LUGAR, "fuerte"),
     "dondeeselafter": ("dondeeselafter.com", "https://www.dondeeselafter.com/", LUGAR, "fuerte"),
     "dondeeselafter_tour": ("dondeeselafter.com/tour", "https://www.dondeeselafter.com/rawayana-tour", LUGAR, "fuerte"),
+}
+
+# Bancos / patrocinadores con web en WordPress: se busca "rawayana" en sus promociones,
+# notas de prensa, eventos, popups y páginas (API pública de WordPress).
+# Banesco: la pancarta de la gira apareció en la Torre Banesco y se rumora una preventa exclusiva.
+WORDPRESS_BUSQUEDAS = {
+    "Banesco": ("https://www.banesco.com",
+                ["promociones", "nota-de-prensa", "events", "popups", "pages", "posts"]),
 }
 
 # Enlaces nuevos en las webs de la banda que apunten a una ticketera venezolana o mencionen Venezuela
@@ -132,6 +141,7 @@ INSTAGRAM_FEEDS = {
     # "More Experience": ("https://rss.app/feeds/....xml", "media"),
     # "Agte Live": ("https://rss.app/feeds/....xml", "media"),
     # "Alive / Grupo Fórum": ("https://rss.app/feeds/....xml", "media"),
+    # "Banesco (@banesco)": ("https://rss.app/feeds/....xml", "fuerte"),
 }
 
 # Canales PÚBLICOS de Telegram (se leen por t.me/s/<canal>). nombre_canal: nivel
