@@ -44,14 +44,15 @@ SHOPIFY_TIENDAS = {
 # ---------------------------------------------------------------------------
 # 2) Páginas que se vigilan por cambios (cuenta apariciones de una palabra)
 #    id: (nombre, url, regex, nivel)
+#    Una simple mención en una portada es "media" (⚠️): no significa que haya evento a la venta.
 # ---------------------------------------------------------------------------
 PAGINAS = {
-    "ticketmundo_home": ("Ticketmundo (portada)", "https://www.ticketmundo.com.ve/", ARTISTA, "fuerte"),
-    "liveri_home": ("Liveri (portada)", "https://liveritickets.com/", ARTISTA, "fuerte"),
-    "mitickera_home": ("MiTickera (portada)", "https://www.mitickera.com/", ARTISTA, "fuerte"),
-    "passline_ve": ("Passline (portada)", "https://www.passline.com/", ARTISTA, "fuerte"),
-    "ticketplate_home": ("Ticketplate (portada)", "https://www.ticketplate.com/", ARTISTA, "fuerte"),
-    "cusica_home": ("Cusica (portada)", "https://cusica.com/", ARTISTA, "fuerte"),
+    "ticketmundo_home": ("Ticketmundo (portada)", "https://www.ticketmundo.com.ve/", ARTISTA, "media"),
+    "liveri_home": ("Liveri (portada)", "https://liveritickets.com/", ARTISTA, "media"),
+    "mitickera_home": ("MiTickera (portada)", "https://www.mitickera.com/", ARTISTA, "media"),
+    "passline_ve": ("Passline (portada)", "https://www.passline.com/", ARTISTA, "media"),
+    "ticketplate_home": ("Ticketplate (portada)", "https://www.ticketplate.com/", ARTISTA, "media"),
+    "cusica_home": ("Cusica (portada)", "https://cusica.com/", ARTISTA, "media"),
     "rawayana_com": ("rawayana.com", "https://www.rawayana.com/", LUGAR, "fuerte"),
     "dondeeselafter": ("dondeeselafter.com", "https://www.dondeeselafter.com/", LUGAR, "fuerte"),
     "dondeeselafter_tour": ("dondeeselafter.com/tour", "https://www.dondeeselafter.com/rawayana-tour", LUGAR, "fuerte"),
