@@ -1,0 +1,201 @@
+{
+ "conteos": {
+  "cusica_home": 0,
+  "dondeeselafter": 0,
+  "dondeeselafter_tour": 0,
+  "liveri_home": 0,
+  "passline_ve": 0,
+  "rawayana_com": 1,
+  "ticketmundo_home": 0,
+  "ticketplate_home": 0
+ },
+ "enlaces": {
+  "dondeeselafter_links": [],
+  "rawayana_com_links": []
+ },
+ "inicio": "2026-12-10T14:37:57.572675+00:00",
+ "probables": {
+  "https://cusica.com/products/donde-es-el-after": false,
+  "https://cusica.com/products/rawayana": false,
+  "https://cusica.com/products/rawayana-2027": false,
+  "https://cusica.com/products/rawayana-caracas": false,
+  "https://cusica.com/products/rawayana-caracas-2": false,
+  "https://dondeeselafter.ticketmundo.com.ve/": false,
+  "https://dondeeselafter2027.ticketmundo.com.ve/": false,
+  "https://rawayana.ticketmundo.com.ve/": false,
+  "https://rawayana2027.ticketmundo.com.ve/": false,
+  "https://rawayanacaracas.ticketmundo.com.ve/": false,
+  "https://rawayanaencaracas.ticketmundo.com.ve/": false,
+  "https://rawayanaenvenezuela.ticketmundo.com.ve/": false,
+  "https://www.passline.com/eventos/rawayana": false,
+  "https://www.passline.com/view-event/rawayana": false,
+  "https://www.passline.com/view-event/rawayana-caracas": false
+ },
+ "salud": {
+  "cusica_home": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Cusica (portada)"
+  },
+  "dondeeselafter": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "dondeeselafter.com"
+  },
+  "dondeeselafter_links": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "dondeeselafter.com (enlaces)"
+  },
+  "dondeeselafter_tour": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "dondeeselafter.com/tour"
+  },
+  "gnews_0": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Google News #1"
+  },
+  "gnews_1": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Google News #2"
+  },
+  "gnews_2": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Google News #3"
+  },
+  "gnews_3": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Google News #4"
+  },
+  "liveri_home": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Liveri (portada)"
+  },
+  "mitickera_home": {
+   "caida_inicial": true,
+   "error": "bloqueado por Cloudflare",
+   "fallos": 1,
+   "nombre": "MiTickera (portada)"
+  },
+  "passline_ve": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Passline (portada)"
+  },
+  "probables": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Direcciones probables"
+  },
+  "rawayana_com": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "rawayana.com"
+  },
+  "rawayana_com_links": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "rawayana.com (enlaces de compra)"
+  },
+  "rss_El Diario": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "El Diario"
+  },
+  "rss_El Pitazo": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "El Pitazo"
+  },
+  "rss_El Universal": {
+   "caida_inicial": true,
+   "error": "HTTP 404",
+   "fallos": 1,
+   "nombre": "El Universal"
+  },
+  "rss_La Patilla": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "La Patilla"
+  },
+  "rss_Meridiano": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Meridiano"
+  },
+  "rss_Últimas Noticias": {
+   "caida_inicial": true,
+   "error": "HTTP 202",
+   "fallos": 1,
+   "nombre": "Últimas Noticias"
+  },
+  "seated": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Gira oficial de la banda"
+  },
+  "shopify_Cusica": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Cusica (tienda)"
+  },
+  "sitemap_Cusica": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Cusica (sitemap)"
+  },
+  "sitemap_Liveri": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Liveri (sitemap)"
+  },
+  "sitemap_MiTickera": {
+   "caida_inicial": true,
+   "error": "bloqueado por Cloudflare",
+   "fallos": 1,
+   "nombre": "MiTickera (sitemap)"
+  },
+  "sitemap_Passline": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Passline (sitemap)"
+  },
+  "sitemap_Ticketmundo": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Ticketmundo (sitemap)"
+  },
+  "sitemap_Ticketplate": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Ticketplate (sitemap)"
+  },
+  "ticketmundo_api": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Ticketmundo (eventos)"
+  },
+  "ticketmundo_home": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Ticketmundo (portada)"
+  },
+  "ticketplate_api": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Ticketplate (eventos)"
+  },
+  "ticketplate_home": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Ticketplate (portada)"
+  }
+ },
+ "vistos": {}
+}
