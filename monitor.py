@@ -177,13 +177,24 @@ def f_pagina(fid, nombre, url, patron, nivel):
         txt = get_ok(url).text
         n = len(rx.findall(txt))
         mem = st.setdefault("conteos", {})
+        cand = st.setdefault("conteos_candidatos", {})
         antes = mem.get(fid)
-        mem[fid] = n
         if antes is None or n <= antes:
-            return []   # primera vez = línea base; o no aumentó
+            mem[fid] = n                 # primera vez = línea base; o no aumentó
+            cand.pop(fid, None)
+            return []
+        if cand.get(fid) != n:           # subió: esperar a confirmarlo en la siguiente revisión
+            cand[fid] = n                # (así se ignoran cambios pasajeros de la página)
+            return []
+        cand.pop(fid, None)
+        mem[fid] = n
+        plano = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", txt)))
+        mm = rx.search(plano)
+        contexto = (f"Texto: «…{plano[max(0, mm.start() - 80):mm.end() + 80].strip()}…»" if mm
+                    else "La mención está en el código de la página, no en el texto visible.")
         return [Hallazgo(nivel, nombre, f"Apareció «{patron.split('|')[0]}» en la página "
-                                        f"({antes} → {n} menciones)", url,
-                         clave=f"pagina:{fid}:{n}")]
+                                        f"({antes} → {n} menciones). Todavía no es un evento a la venta.", url,
+                         clave=f"pagina:{fid}:{n}", detalle=contexto)]
     return run
 
 
