@@ -15,7 +15,7 @@
  },
  "inicio": "2026-12-10T14:37:57.572675+00:00",
  "pendiente": {
-  "avisado_timeout": false,
+  "avisado_timeout": true,
   "t": "2026-12-10T14:48:46.430601+00:00"
  },
  "probables": {
@@ -200,7 +200,7 @@
    "nombre": "Ticketplate (portada)"
   }
  },
- "tg_offset": 280918093,
+ "tg_offset": 280918094,
  "ultimo_ok": 29,
  "ultimo_total": 32,
  "vistos": {
@@ -217,6 +217,13 @@
    "t": "2026-12-10T14:48:45.887343+00:00",
    "titulo": "Rawayana revela precios para sus conciertos en el Monumental de Caracas - La Prensa de Monagas",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnJDaGI3dlZ4TUMyZHZLRmc5Ynl4UGJaUV9tTmVQdlZtaTVlLUJhbHJXYjA2ZWlBaWF0TmxVVkFXZzBYdmVIQnI2YWNGbGpuLXBZVUZNQ3lrRUZPWkdpWEx0WmxuWDVKWU8xdWZKbGpNOUhUMFpJaEI5dTh2LUhfN0o4OGYya29oaTEzbXFpM0pnOHBYbktLM3V2RXZoNXd3Sm1BcQ?oc=5"
+  },
+  "rss:revelan los precios oficiales para los conciertos de rawayana en caracas notitarde": {
+   "estado": null,
+   "nivel": "prensa",
+   "t": "2026-12-10T17:19:49.223749+00:00",
+   "titulo": "Revelan los precios oficiales para los conciertos de Rawayana en Caracas - Notitarde",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmQzOWlsU2tIM2xyc252T3BqVUYxSnlnY25XSlkzRDRCMDdLRmRMLWpna0I4cmY4TGJ3dThaUHdJZzFkaG1YZkcySmZxb0VHNE5WYmNRTWlFQWhoTDlYWlF2dy1SWTRVZHNka0JaS2JleTNKSTNDRU8yU3hVZUdFTjlTUDhjV250SWdQZy1obzN5QVJZbTJjNkNNX0lMdWhtaFVMbjJ5SXNlNTRzbkZwZm9yRkdoT0lDMlBkeEpR?oc=5"
   }
  },
  "wa_saludados": []
