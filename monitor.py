@@ -88,7 +88,8 @@ def get_ok(url, **kw):
 class Hallazgo:
     """Algo que coincide. clave = identificador único para no repetir avisos."""
 
-    def __init__(self, nivel, fuente, titulo, url=None, clave=None, estado=None, detalle=None):
+    def __init__(self, nivel, fuente, titulo, url=None, clave=None, estado=None, detalle=None,
+                 confiable=False):
         self.nivel = nivel          # "fuerte" | "media" | "prensa"
         self.fuente = fuente
         self.titulo = titulo
@@ -96,7 +97,7 @@ class Hallazgo:
         self.clave = clave or hashlib.sha1(f"{fuente}|{titulo}|{url}".encode()).hexdigest()[:16]
         self.estado = estado        # p. ej. "a la venta", "venta bloqueada", "agotado"
         self.detalle = detalle
-        if self.nivel == "fuerte" and url and not es_oficial(url):
+        if self.nivel == "fuerte" and url and not confiable and not es_oficial(url):
             self.nivel = "media"    # filtro anti-estafa: enlace fuera de dominios oficiales
 
 
@@ -115,7 +116,9 @@ def f_ticketplate(st):
                 link = f"https://{dom}/{ev.get('slug')}"
                 estado = ("agotado" if ev.get("sold_out") else
                           "venta aún cerrada" if ev.get("sales_blocked") else "a la venta")
-                out.append(Hallazgo("fuerte", "Ticketplate", ev.get("name"), link,
+                # El enlace sale de la propia API de Ticketplate, aunque use un dominio de marca
+                # blanca de la productora (ej. tickets.cusica.com, tickets.alivevzl.com)
+                out.append(Hallazgo("fuerte", "Ticketplate", ev.get("name"), link, confiable=True,
                                     clave=f"ticketplate:{ev.get('pk')}", estado=estado,
                                     detalle=f"{ev.get('city_name') or ''} · {ev.get('datetime') or ''}"))
         url = j.get("next")
