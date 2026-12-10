@@ -124,7 +124,7 @@
   },
   "rss_El Universal": {
    "caida_inicial": true,
-   "error": "HTTP 404",
+   "error": "HTTP 502",
    "fallos": 7,
    "nombre": "El Universal"
   },
@@ -140,7 +140,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 202",
-   "fallos": 2,
+   "fallos": 3,
    "nombre": "Últimas Noticias"
   },
   "seated": {
