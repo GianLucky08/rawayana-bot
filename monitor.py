@@ -343,15 +343,20 @@ def enviar(texto):
             time.sleep(2)
 
 
-def leer_comandos(st, fuentes_ok, total):
-    """Responde /estado, /fuentes y /prueba (con unos minutos de retraso, según el intervalo)."""
+def leer_comandos(st, espera=0):
+    """Responde /estado, /fuentes y /prueba. 'espera' = segundos de long polling."""
     token = os.environ.get("TELEGRAM_TOKEN")
     if SECO or not token:
         return
     try:
-        r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=20,
-                         params={"offset": st.get("tg_offset", 0), "timeout": 0}).json()
-    except Exception:
+        r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=espera + 15,
+                         params={"offset": st.get("tg_offset", 0), "timeout": espera}).json()
+    except Exception as e:
+        print("No pude leer comandos:", type(e).__name__)
+        return
+    if not r.get("ok"):
+        print("getUpdates respondió:", str(r)[:200])
+        time.sleep(5)
         return
     permitidos = set(chat_ids())
     for u in r.get("result", []):
@@ -360,15 +365,24 @@ def leer_comandos(st, fuentes_ok, total):
         if str((msg.get("chat") or {}).get("id")) not in permitidos:
             continue
         cmd = (msg.get("text") or "").strip().split()[0].split("@")[0].lower() if msg.get("text") else ""
+        print("Comando recibido:", cmd)
         if cmd in ("/estado", "/start"):
-            enviar(texto_estado(st, fuentes_ok, total))
+            enviar(texto_estado(st))
         elif cmd == "/fuentes":
             enviar(texto_fuentes(st))
         elif cmd == "/prueba":
             enviar("🧪 Prueba: el bot está vivo y te puede escribir.")
 
 
-def texto_estado(st, fuentes_ok, total):
+def escuchar(st, segundos):
+    """Se queda atento a los comandos de Telegram durante 'segundos' (respuesta casi inmediata)."""
+    fin = time.time() + segundos
+    while time.time() < fin - 5:
+        leer_comandos(st, espera=int(min(50, fin - time.time())))
+
+
+def texto_estado(st):
+    fuentes_ok, total = st.get("ultimo_ok", "?"), st.get("ultimo_total", "?")
     hora = datetime.now(VE).strftime("%d/%m %I:%M %p")
     avisos = len(st.get("vistos", {}))
     pend = "Sí, hay un ⚠️ esperando confirmación" if st.get("pendiente") else "No"
@@ -492,13 +506,14 @@ def revisar(st):
 
     procesar(st, hallazgos)
 
+    st["ultimo_ok"], st["ultimo_total"] = ok, len(fuentes)
     hoy = datetime.now(VE)
     if (C.HORA_RESUMEN_DIARIO is not None and hoy.hour >= C.HORA_RESUMEN_DIARIO
             and st.get("ultimo_resumen") != hoy.date().isoformat() and not primera):
         st["ultimo_resumen"] = hoy.date().isoformat()
-        enviar(texto_estado(st, ok, len(fuentes)))
+        enviar(texto_estado(st))
 
-    leer_comandos(st, ok, len(fuentes))
+    leer_comandos(st)
     print(f"{datetime.now(VE):%Y-%m-%d %H:%M} · fuentes OK {ok}/{len(fuentes)} · coincidencias {len(hallazgos)}")
 
 
@@ -533,9 +548,12 @@ def main():
         st = cargar()
         revisar(st)
         guardar(st)
+        espera = a.loop or int(os.environ.get("ESCUCHAR_SEGUNDOS", "0"))
+        if espera > 0:
+            escuchar(st, max(60, espera))   # contesta comandos al instante mientras espera
+            guardar(st)
         if not a.loop:
             break
-        time.sleep(max(60, a.loop))
 
 
 if __name__ == "__main__":
