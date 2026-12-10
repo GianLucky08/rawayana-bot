@@ -134,8 +134,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": "HTTP 502",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -201,7 +201,7 @@
   }
  },
  "tg_offset": 280918098,
- "ultimo_ok": 28,
+ "ultimo_ok": 29,
  "ultimo_total": 32,
  "vistos": {
   "rss:conoce el precio de las entradas al concierto de rawayana en caracas primera edición col": {
@@ -217,6 +217,13 @@
    "t": "2026-12-10T15:04:07.391975+00:00",
    "titulo": "Despliegan cartel de Rawayana por los conciertos \"¿Dónde es el after?\" en Caracas",
    "url": "https://meridiano.net/farandula/despliegan-cartel-de-rawayana-por-los-conciertos-donde-es-el-after-en-caracas-20261210104400"
+  },
+  "rss:rawayana en caracas esta entidad bancaria tendría la preventa exclusiva de las entradas": {
+   "estado": null,
+   "nivel": "prensa",
+   "t": "2026-12-10T20:06:40.160576+00:00",
+   "titulo": "Rawayana en Caracas: esta entidad bancaria tendría la preventa exclusiva de las entradas",
+   "url": "https://meridiano.net/farandula/rawayana-en-caracas-esta-entidad-bancaria-tendria-la-preventa-exclusiva-de-las-entradas-20261210115000"
   },
   "rss:rawayana en caracas esta entidad bancaria tendría la preventa exclusiva de las entradas me": {
    "estado": null,
