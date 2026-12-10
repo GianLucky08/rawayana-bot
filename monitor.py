@@ -40,6 +40,8 @@ RE_LUGAR = re.compile(C.LUGAR, re.I)
 RE_VENTA = re.compile(C.VENTA, re.I)
 RE_PRODUCTORAS = re.compile(C.OTRAS_PRODUCTORAS, re.I)
 RE_ENLACE = re.compile(C.ENLACE_INTERESANTE, re.I)
+RE_VENTA_ABIERTA = re.compile(C.VENTA_ABIERTA, re.I)
+RE_DUDOSA = re.compile(C.PRENSA_DUDOSA, re.I)
 
 SECO = False
 session = requests.Session()
@@ -271,7 +273,10 @@ def f_rss(nombre, url, nivel, exige_venta=True):
             if m:
                 det = f"Menciona a la productora: {m.group(0)}"
             norm = re.sub(r"\W+", " ", titulo.lower()).strip()[:90]
-            out.append(Hallazgo(nivel, fuente, titulo.strip()[:200], e.get("link"),
+            nivel_item = nivel
+            if nivel == "prensa" and (not RE_VENTA_ABIERTA.search(texto) or RE_DUDOSA.search(titulo)):
+                nivel_item = "resumen"   # noticia sin venta abierta: solo al resumen de las 8 pm
+            out.append(Hallazgo(nivel_item, fuente, titulo.strip()[:200], e.get("link"),
                                 clave=f"rss:{norm}", detalle=det))
         return out
     return run
@@ -445,6 +450,16 @@ def texto_estado(st):
             f"🎸 {C.FECHAS}\n\nEscribe /fuentes para ver el detalle.")
 
 
+def texto_noticias(st):
+    notas = st.get("noticias_resumen") or []
+    if not notas:
+        return ""
+    lineas = ["\n\n📰 <b>Noticias de hoy sin venta confirmada</b> (no requieren acción):"]
+    for n in notas[-6:]:
+        lineas.append(f"• {esc(n['fuente'])}: {esc(n['titulo'])}")
+    return "\n".join(lineas)
+
+
 def texto_fuentes(st):
     lineas = ["<b>Estado de las fuentes</b>"]
     for fid, info in sorted(st.get("salud", {}).items(), key=lambda x: x[1].get("nombre", "")):
@@ -481,12 +496,21 @@ def procesar(st, hallazgos):
             vistos[h.clave] = {"estado": h.estado, "nivel": h.nivel, "t": ahora().isoformat(),
                                "titulo": h.titulo, "url": h.url}
 
+    resumen = st.setdefault("noticias_resumen", [])
+    for h in nuevos:
+        if h.nivel == "resumen":
+            resumen.append({"fuente": h.fuente, "titulo": h.titulo, "url": h.url})
+    del resumen[:-10]   # guarda solo las últimas 10
     fuertes = [h for h in nuevos if h.nivel == "fuerte"]
-    debiles = [h for h in nuevos if h.nivel != "fuerte"]
+    debiles = [h for h in nuevos if h.nivel not in ("fuerte", "resumen")]
 
     if fuertes:
-        cab = ("✅✅ <b>CONFIRMADO: VENTA OFICIAL DE RAWAYANA</b>" if st.get("pendiente")
-               else "✅ <b>OFICIAL: apareció Rawayana en una fuente oficial</b>")
+        if any(h.estado == "a la venta" for h in fuertes):
+            cab = "🚨🎟️ <b>¡ENTRADAS DE RAWAYANA A LA VENTA!</b>"
+        else:
+            cab = ("✅✅ <b>CONFIRMADO en una fuente oficial</b>" if st.get("pendiente")
+                   else "✅ <b>OFICIAL: Rawayana apareció en una fuente oficial</b>")
+            cab += "\n(Revisa el estado: si la venta aún no abre, te aviso con 🚨 cuando abra.)"
         enviar(cab + f"\n🎸 {C.FECHAS}\n\n" + "\n\n".join(formato(h) for h in fuertes)
                + "\n\nℹ️ Compra solo desde estos enlaces (dominios oficiales).")
         st["pendiente"] = None
@@ -564,7 +588,8 @@ def revisar(st):
     if (C.HORA_RESUMEN_DIARIO is not None and hoy.hour >= C.HORA_RESUMEN_DIARIO
             and st.get("ultimo_resumen") != hoy.date().isoformat() and not primera):
         st["ultimo_resumen"] = hoy.date().isoformat()
-        enviar(texto_estado(st))
+        enviar(texto_estado(st) + texto_noticias(st))
+        st["noticias_resumen"] = []
 
     leer_comandos(st)
     print(f"{datetime.now(VE):%Y-%m-%d %H:%M} · fuentes OK {ok}/{len(fuentes)} · coincidencias {len(hallazgos)}")
