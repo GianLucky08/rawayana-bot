@@ -143,6 +143,22 @@ TELEGRAM_CANALES = {
 OTRAS_PRODUCTORAS = r"concerts music|cusica|f[eé]nix|livevip|more experience|agte|alive|grupo f[oó]rum"
 
 # ---------------------------------------------------------------------------
+# Filtro de prensa: solo avisar al instante si la noticia dice que la VENTA ABRIÓ
+# (o que abre en una fecha concreta). Lo demás (precios filtrados, rumores, bancos,
+# pancartas…) va al resumen de las 8 pm, sin notificación.
+# ---------------------------------------------------------------------------
+VENTA_ABIERTA = (
+    r"(a la venta|ya est[aá]n? disponibles?|ya (puedes|pueden|se pueden) (comprar|adquirir)"
+    r"|(puedes|podr[aá]s) comprar|d[oó]nde comprar|c[oó]mo comprar"
+    r"|(habilit\w*|inici\w*|comenz\w*|comienz\w*|arranc\w*|abr\w*|empez\w*|empiez\w*) (la |su )?(pre-?)?venta"
+    r"|(pre-?)?venta\b[^.?!:]{0,40}?\b(inici\w*|comienz\w*|comenz\w*|arranc\w*|abri\w*|abre|empiez\w*|empez\w*)"
+    r"|agotad[oa]s|sold ?out)"
+)
+# Si el TÍTULO tiene alguna de estas palabras, es especulación: no se avisa al instante.
+PRENSA_DUDOSA = (r"tendr[ií]a|podr[ií]a|ser[ií]a|supuest|rumor|filtr|habr[ií]a|posible"
+                 r"|pr[oó]ximamente|pronto|a[uú]n no|todav[ií]a no|por anunciar|revelar[aá]")
+
+# ---------------------------------------------------------------------------
 # Ajustes
 # ---------------------------------------------------------------------------
 HORAS_SIN_CONFIRMAR = 2        # tras un ⚠️, avisar si en este tiempo nada lo confirma
