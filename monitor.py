@@ -216,6 +216,40 @@ def f_enlaces(fid, nombre, url):
     return run
 
 
+def f_wordpress(nombre, base, tipos):
+    """Busca "rawayana" en la API pública de WordPress de un sitio (ej. Banesco)."""
+    def run(st):
+        mem = st.setdefault("wordpress", {})
+        out, algun_ok = [], False
+        for t in tipos:
+            clave_mem = f"{nombre}:{t}"
+            try:
+                r = get_ok(f"{base}/wp-json/wp/v2/{t}?search=rawayana&per_page=20"
+                           "&_fields=id,date,link,title")
+                items = r.json()
+            except (FuenteError, ValueError):
+                continue
+            if not isinstance(items, list):
+                continue
+            algun_ok = True
+            ids = {str(i.get("id")) for i in items}
+            antes = mem.get(clave_mem)
+            mem[clave_mem] = sorted(ids | set(antes or []))
+            if antes is None:
+                continue                      # primera vez = línea base
+            for i in items:
+                if str(i.get("id")) in antes:
+                    continue
+                titulo = html.unescape(re.sub(r"<[^>]+>", "", (i.get("title") or {}).get("rendered", "")))
+                out.append(Hallazgo("fuerte", f"{nombre} ({t})", f"Publicó algo sobre Rawayana: {titulo}",
+                                    i.get("link"), clave=f"wp:{nombre}:{t}:{i.get('id')}",
+                                    detalle=f"Fecha: {i.get('date', '')[:10]}"))
+        if not algun_ok:
+            raise FuenteError("no responde la API de WordPress")
+        return out
+    return run
+
+
 def _locs(xml):
     return re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", xml, re.I)
 
@@ -322,6 +356,8 @@ def construir_fuentes():
         F.append((f"shopify_{nombre}", f"{nombre} (tienda)", f_shopify(nombre, base), True))
     for fid, (nombre, url, patron, nivel) in C.PAGINAS.items():
         F.append((fid, nombre, f_pagina(fid, nombre, url, patron, nivel), True))
+    for nombre, (base, tipos) in C.WORDPRESS_BUSQUEDAS.items():
+        F.append((f"wp_{nombre}", f"{nombre} (promociones y prensa)", f_wordpress(nombre, base, tipos), True))
     for fid, (nombre, url) in C.PAGINAS_ENLACES.items():
         F.append((fid, nombre, f_enlaces(fid, nombre, url), False))
     for nombre, url in C.SITEMAPS.items():
