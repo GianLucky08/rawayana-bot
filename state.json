@@ -134,8 +134,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 502",
+   "fallos": 1,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -201,9 +201,16 @@
   }
  },
  "tg_offset": 280918096,
- "ultimo_ok": 29,
+ "ultimo_ok": 28,
  "ultimo_total": 32,
  "vistos": {
+  "rss:conoce el precio de las entradas al concierto de rawayana en caracas primera edición col": {
+   "estado": null,
+   "nivel": "prensa",
+   "t": "2026-12-10T18:56:25.950178+00:00",
+   "titulo": "Conoce el precio de las entradas al concierto de Rawayana en Caracas - Primera Edición Col",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlVXeTJMbDlhUzdGS3g3ZFJ4WGpNdGhETUhORkM0VHhqOFgwRldmYmtBUHl0SGZZTVZ5MjR3VzlXTEdKb0YzVkpTOE5EX1JlS1RnUWE4d0llSFkzS2c3Nk5SX0xpM1Z3Q1VUT3puSHpmTTJDanJQbjhsQnVNX0RDQWpUZVhwbWJTY2JyTGlaLTVhc25aOEJVZHppZlJLYndV?oc=5"
+  },
   "rss:despliegan cartel de rawayana por los conciertos dónde es el after en caracas": {
    "estado": null,
    "nivel": "prensa",
