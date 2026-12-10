@@ -1,5 +1,6 @@
 {
  "conteos": {
+  "banesco_home": 0,
   "cusica_home": 0,
   "dondeeselafter": 0,
   "dondeeselafter_tour": 0,
@@ -35,6 +36,11 @@
   "https://www.passline.com/view-event/rawayana-caracas": false
  },
  "salud": {
+  "banesco_home": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Banesco (portada)"
+  },
   "cusica_home": {
    "error": null,
    "fallos": 0,
@@ -118,7 +124,7 @@
   },
   "rss_El Universal": {
    "caida_inicial": true,
-   "error": "HTTP 404",
+   "error": "sin conexión (ReadTimeout)",
    "fallos": 7,
    "nombre": "El Universal"
   },
@@ -133,8 +139,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 202",
+   "fallos": 1,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -197,11 +203,16 @@
    "error": null,
    "fallos": 0,
    "nombre": "Ticketplate (portada)"
+  },
+  "wp_Banesco": {
+   "error": null,
+   "fallos": 0,
+   "nombre": "Banesco (promociones y prensa)"
   }
  },
  "tg_offset": 280918099,
- "ultimo_ok": 29,
- "ultimo_total": 32,
+ "ultimo_ok": 30,
+ "ultimo_total": 34,
  "vistos": {
   "pagina:cusica_home:1": {
    "estado": null,
@@ -253,5 +264,15 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmQzOWlsU2tIM2xyc252T3BqVUYxSnlnY25XSlkzRDRCMDdLRmRMLWpna0I4cmY4TGJ3dThaUHdJZzFkaG1YZkcySmZxb0VHNE5WYmNRTWlFQWhoTDlYWlF2dy1SWTRVZHNka0JaS2JleTNKSTNDRU8yU3hVZUdFTjlTUDhjV250SWdQZy1obzN5QVJZbTJjNkNNX0lMdWhtaFVMbjJ5SXNlNTRzbkZwZm9yRkdoT0lDMlBkeEpR?oc=5"
   }
  },
- "wa_saludados": []
+ "wa_saludados": [],
+ "wordpress": {
+  "Banesco:events": [],
+  "Banesco:nota-de-prensa": [
+   "26006"
+  ],
+  "Banesco:pages": [],
+  "Banesco:popups": [],
+  "Banesco:posts": [],
+  "Banesco:promociones": []
+ }
 }
