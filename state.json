@@ -140,7 +140,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 202",
-   "fallos": 3,
+   "fallos": 4,
    "nombre": "Últimas Noticias"
   },
   "seated": {
