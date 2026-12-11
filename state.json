@@ -186,7 +186,7 @@
   },
   "ticketmundo_api": {
    "error": "HTTP 403",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "Ticketmundo (eventos)"
   },
   "ticketmundo_home": {
