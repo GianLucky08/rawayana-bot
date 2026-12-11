@@ -77,8 +77,8 @@
    "nombre": "Google News #3"
   },
   "gnews_3": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #4"
   },
   "liveri_home": {
@@ -139,8 +139,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 502",
+   "fallos": 1,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918103,
- "ultimo_ok": 31,
+ "ultimo_ok": 29,
  "ultimo_resumen": "2026-12-10",
  "ultimo_total": 34,
  "vistos": {
