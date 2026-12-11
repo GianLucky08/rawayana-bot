@@ -77,8 +77,8 @@
    "nombre": "Google News #3"
   },
   "gnews_3": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #4"
   },
   "liveri_home": {
@@ -129,8 +129,8 @@
    "nombre": "El Universal"
   },
   "rss_La Patilla": {
-   "error": "bloqueado por Cloudflare",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
