@@ -62,8 +62,8 @@
    "nombre": "dondeeselafter.com/tour"
   },
   "gnews_0": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #1"
   },
   "gnews_1": {
@@ -77,8 +77,8 @@
    "nombre": "Google News #3"
   },
   "gnews_3": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #4"
   },
   "liveri_home": {
@@ -185,8 +185,8 @@
    "nombre": "Ticketplate (sitemap)"
   },
   "ticketmundo_api": {
-   "error": "HTTP 403",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Ticketmundo (eventos)"
   },
   "ticketmundo_home": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918103,
- "ultimo_ok": 28,
+ "ultimo_ok": 27,
  "ultimo_resumen": "2026-12-10",
  "ultimo_total": 34,
  "vistos": {
