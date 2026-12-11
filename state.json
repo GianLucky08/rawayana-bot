@@ -118,8 +118,8 @@
    "nombre": "El Diario"
   },
   "rss_El Pitazo": {
-   "error": "bloqueado por Cloudflare",
-   "fallos": 7,
+   "error": null,
+   "fallos": 0,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
@@ -139,8 +139,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": "HTTP 202",
-   "fallos": 7,
+   "error": null,
+   "fallos": 0,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -175,8 +175,8 @@
    "nombre": "Passline (sitemap)"
   },
   "sitemap_Ticketmundo": {
-   "error": "sin conexión (ReadTimeout)",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Ticketmundo (sitemap)"
   },
   "sitemap_Ticketplate": {
@@ -190,8 +190,8 @@
    "nombre": "Ticketmundo (eventos)"
   },
   "ticketmundo_home": {
-   "error": "sin conexión (ReadTimeout)",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Ticketmundo (portada)"
   },
   "ticketplate_api": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918103,
- "ultimo_ok": 27,
+ "ultimo_ok": 31,
  "ultimo_resumen": "2026-12-10",
  "ultimo_total": 34,
  "vistos": {
