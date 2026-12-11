@@ -140,7 +140,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 502",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -196,12 +196,12 @@
   },
   "ticketplate_api": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 2,
+   "fallos": 3,
    "nombre": "Ticketplate (eventos)"
   },
   "ticketplate_home": {
-   "error": "sin conexión (ReadTimeout)",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Ticketplate (portada)"
   },
   "wp_Banesco": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918103,
- "ultimo_ok": 28,
+ "ultimo_ok": 29,
  "ultimo_resumen": "2026-12-10",
  "ultimo_total": 34,
  "vistos": {
