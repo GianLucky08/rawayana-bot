@@ -62,8 +62,8 @@
    "nombre": "dondeeselafter.com/tour"
   },
   "gnews_0": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #1"
   },
   "gnews_1": {
@@ -130,7 +130,7 @@
   },
   "rss_La Patilla": {
    "error": "bloqueado por Cloudflare",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918104,
- "ultimo_ok": 29,
+ "ultimo_ok": 28,
  "ultimo_resumen": "2026-12-10",
  "ultimo_total": 34,
  "vistos": {
