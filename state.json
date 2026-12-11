@@ -118,8 +118,8 @@
    "nombre": "El Diario"
   },
   "rss_El Pitazo": {
-   "error": null,
-   "fallos": 0,
+   "error": "bloqueado por Cloudflare",
+   "fallos": 1,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918103,
- "ultimo_ok": 30,
+ "ultimo_ok": 29,
  "ultimo_resumen": "2026-12-10",
  "ultimo_total": 34,
  "vistos": {
