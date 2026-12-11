@@ -119,12 +119,12 @@
   },
   "rss_El Pitazo": {
    "error": "bloqueado por Cloudflare",
-   "fallos": 4,
+   "fallos": 5,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
    "caida_inicial": true,
-   "error": "HTTP 502",
+   "error": "HTTP 404",
    "fallos": 7,
    "nombre": "El Universal"
   },
