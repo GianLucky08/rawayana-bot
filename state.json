@@ -72,7 +72,7 @@
    "nombre": "Google News #2"
   },
   "gnews_2": {
-   "error": "HTTP 429",
+   "error": "HTTP 503",
    "fallos": 7,
    "nombre": "Google News #3"
   },
