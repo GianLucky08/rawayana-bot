@@ -118,8 +118,8 @@
    "nombre": "El Diario"
   },
   "rss_El Pitazo": {
-   "error": "HTTP 502",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918105,
- "ultimo_ok": 30,
+ "ultimo_ok": 31,
  "ultimo_resumen": "2026-12-11",
  "ultimo_total": 34,
  "vistos": {
