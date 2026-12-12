@@ -119,12 +119,12 @@
   },
   "rss_El Pitazo": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 2,
+   "fallos": 3,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
    "caida_inicial": true,
-   "error": "HTTP 404",
+   "error": "HTTP 502",
    "fallos": 7,
    "nombre": "El Universal"
   },
