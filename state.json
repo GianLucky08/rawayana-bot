@@ -139,8 +139,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": "HTTP 202",
-   "fallos": 7,
+   "error": null,
+   "fallos": 0,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918105,
- "ultimo_ok": 30,
+ "ultimo_ok": 31,
  "ultimo_resumen": "2026-12-11",
  "ultimo_total": 34,
  "vistos": {
