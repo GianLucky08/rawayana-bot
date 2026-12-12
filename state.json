@@ -62,8 +62,8 @@
    "nombre": "dondeeselafter.com/tour"
   },
   "gnews_0": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #1"
   },
   "gnews_1": {
@@ -77,8 +77,8 @@
    "nombre": "Google News #3"
   },
   "gnews_3": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #4"
   },
   "liveri_home": {
@@ -175,8 +175,8 @@
    "nombre": "Passline (sitemap)"
   },
   "sitemap_Ticketmundo": {
-   "error": "sin conexión (ReadTimeout)",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Ticketmundo (sitemap)"
   },
   "sitemap_Ticketplate": {
@@ -190,8 +190,8 @@
    "nombre": "Ticketmundo (eventos)"
   },
   "ticketmundo_home": {
-   "error": "sin conexión (ReadTimeout)",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Ticketmundo (portada)"
   },
   "ticketplate_api": {
