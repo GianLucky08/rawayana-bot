@@ -124,7 +124,7 @@
   },
   "rss_El Universal": {
    "caida_inicial": true,
-   "error": "HTTP 403",
+   "error": "HTTP 404",
    "fallos": 7,
    "nombre": "El Universal"
   },
