@@ -73,7 +73,7 @@
   },
   "gnews_2": {
    "error": "HTTP 429",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "Google News #3"
   },
   "gnews_3": {
