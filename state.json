@@ -129,8 +129,8 @@
    "nombre": "El Universal"
   },
   "rss_La Patilla": {
-   "error": null,
-   "fallos": 0,
+   "error": "bloqueado por Cloudflare",
+   "fallos": 1,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918105,
- "ultimo_ok": 31,
+ "ultimo_ok": 30,
  "ultimo_resumen": "2026-12-11",
  "ultimo_total": 34,
  "vistos": {
