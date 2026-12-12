@@ -63,22 +63,22 @@
   },
   "gnews_0": {
    "error": "HTTP 503",
-   "fallos": 4,
+   "fallos": 5,
    "nombre": "Google News #1"
   },
   "gnews_1": {
    "error": "HTTP 503",
-   "fallos": 4,
+   "fallos": 5,
    "nombre": "Google News #2"
   },
   "gnews_2": {
    "error": "HTTP 503",
-   "fallos": 4,
+   "fallos": 5,
    "nombre": "Google News #3"
   },
   "gnews_3": {
    "error": "HTTP 503",
-   "fallos": 4,
+   "fallos": 5,
    "nombre": "Google News #4"
   },
   "liveri_home": {
@@ -140,7 +140,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 502",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "Últimas Noticias"
   },
   "seated": {
