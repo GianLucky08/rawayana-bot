@@ -67,8 +67,8 @@
    "nombre": "Google News #1"
   },
   "gnews_1": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #2"
   },
   "gnews_2": {
@@ -211,8 +211,8 @@
   }
  },
  "tg_offset": 280918106,
- "ultimo_ok": 31,
- "ultimo_resumen": "2026-12-11",
+ "ultimo_ok": 30,
+ "ultimo_resumen": "2026-12-12",
  "ultimo_total": 34,
  "vistos": {
   "pagina:cusica_home:1": {
