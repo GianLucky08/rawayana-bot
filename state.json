@@ -18,11 +18,6 @@
  "inicio": "2026-12-10T14:37:57.572675+00:00",
  "noticias_resumen": [
   {
-   "fuente": "Notitarde",
-   "titulo": "Rawayana revela nueva fecha para concierto en Caracas y anuncia venta de entradas - Notitarde",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYTNvM3UzUWI2eW9Pdjk4MkJqWDh1R0gwMG4ycDNwb2gwSEMwTVd6VkR6Z0hDS3c3N0hFR1JDc1VXTFd1ME5QRHRiTWhTNjFrWDBrVmVIRVVURzY5XzNxZjB5Nm50ZWJkNXE3eW05bUNVYndtWDZqVDBWWTZPOTJvaTI4am45NUExU0tublFNd0o4WTh5TkF2azh4U0VIV2Y2Y1Z3RFAxNWJlRjNkRlhGQWdibm5KSk1Ud0g5RUNEZTV5Q1NBMDJER0VJU3VMd3VZ?oc=5"
-  },
-  {
    "fuente": "La Patilla",
    "titulo": "El esperado regreso de Rawayana a Venezuela ya tiene fechas, precios y localidades",
    "url": "https://lapatilla.com/2026/12/14/el-esperado-regreso-de-rawayana-a-venezuela-ya-tiene-fechas-precios-y-localidades/"
@@ -66,6 +61,11 @@
    "fuente": "Howl.Link",
    "titulo": "Rawayana revela nueva fecha para concierto en Caracas y anuncia venta de entradas | Notifalcon - Howl.Link",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE92MmJqTEFVZDNMSGVMZkJHNzJDcWF2eE1nd2VuWENuTDNtZ2pjWG11UjVnd1pWcngtTTVv?oc=5"
+  },
+  {
+   "fuente": "El Cooperante",
+   "titulo": "Rawayana confirma tres conciertos en Caracas: sepa las fechas y los precios de las entradas - El Cooperante",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT2l1c20xNjlWNUZESnhuOVNLbExTbEllMU1IVHZsdllKZERFN3pTLUxsdTlFNHhjZTRON1VIR2xWS3EybU9BbXJ3RWdELXlzaEk2V0dPTTM5dzN2SEF1TU1vcGZFMmsyUmFRNVVISHQ5ajJjU0V0eFZ2bC1HQjhSS2hjb2xiUURCdUpYYlBlU3k4dHFTekR3MGFEa1AyR3FTWl9oQlJ1TW1wQl93MXpPcUxqcXBDSkE?oc=5"
   }
  ],
  "pendiente": null,
@@ -190,8 +190,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 502",
+   "fallos": 1,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -262,7 +262,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 31,
+ "ultimo_ok": 30,
  "ultimo_resumen": "2026-12-13",
  "ultimo_total": 34,
  "vistos": {
@@ -356,6 +356,13 @@
    "t": "2026-12-14T22:54:59.282094+00:00",
    "titulo": "Rawayana confirma conciertos en Caracas: conoce las fechas y los precios - El Pitazo",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0tNWDFxdFVZM2NlYjdmVURZTllVNmh1YXBpTWl5SHpvTEM2QzcxU0V4Tmt0elpaZkdXSW1ycGgwa3VZQVV4WjcyLTR0YkRkMFlkVGh5NjF2UV9xUFdtcUVKUldyOGFMMmJBNEZmcXpuUGpQN2hLVE1tX0x6cVZKVWhSYWZKQ0NpM1BRMjBYNFRLZGhEcFlUeW1FSnI5aE40WmU0bjB5WXJidw?oc=5"
+  },
+  "rss:rawayana confirma tres conciertos en caracas sepa las fechas y los precios de las entradas": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-14T23:54:15.842025+00:00",
+   "titulo": "Rawayana confirma tres conciertos en Caracas: sepa las fechas y los precios de las entradas - El Cooperante",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT2l1c20xNjlWNUZESnhuOVNLbExTbEllMU1IVHZsdllKZERFN3pTLUxsdTlFNHhjZTRON1VIR2xWS3EybU9BbXJ3RWdELXlzaEk2V0dPTTM5dzN2SEF1TU1vcGZFMmsyUmFRNVVISHQ5ajJjU0V0eFZ2bC1HQjhSS2hjb2xiUURCdUpYYlBlU3k4dHFTekR3MGFEa1AyR3FTWl9oQlJ1TW1wQl93MXpPcUxqcXBDSkE?oc=5"
   },
   "rss:rawayana confirma tres conciertos en el estadio monumental de caracas para abril de 2027 e": {
    "estado": null,
