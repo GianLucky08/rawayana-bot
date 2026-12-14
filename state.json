@@ -68,8 +68,8 @@
    "nombre": "dondeeselafter.com/tour"
   },
   "gnews_0": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #1"
   },
   "gnews_1": {
@@ -83,8 +83,8 @@
    "nombre": "Google News #3"
   },
   "gnews_3": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #4"
   },
   "liveri_home": {
@@ -136,7 +136,7 @@
   },
   "rss_La Patilla": {
    "error": "bloqueado por Cloudflare",
-   "fallos": 2,
+   "fallos": 3,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -145,8 +145,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 502",
+   "fallos": 1,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -217,7 +217,7 @@
   }
  },
  "tg_offset": 280918108,
- "ultimo_ok": 30,
+ "ultimo_ok": 27,
  "ultimo_resumen": "2026-12-13",
  "ultimo_total": 34,
  "vistos": {
