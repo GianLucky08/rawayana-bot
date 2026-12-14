@@ -73,8 +73,8 @@
    "nombre": "Google News #1"
   },
   "gnews_1": {
-   "error": "HTTP 429",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Google News #2"
   },
   "gnews_2": {
@@ -99,8 +99,8 @@
    "nombre": "MiTickera (portada)"
   },
   "passline_ve": {
-   "error": "HTTP 502",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Passline (portada)"
   },
   "probables": {
@@ -124,8 +124,8 @@
    "nombre": "El Diario"
   },
   "rss_El Pitazo": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 502",
+   "fallos": 1,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
@@ -176,8 +176,8 @@
    "nombre": "MiTickera (sitemap)"
   },
   "sitemap_Passline": {
-   "error": "HTTP 502",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Passline (sitemap)"
   },
   "sitemap_Ticketmundo": {
@@ -217,7 +217,7 @@
   }
  },
  "tg_offset": 280918108,
- "ultimo_ok": 28,
+ "ultimo_ok": 30,
  "ultimo_resumen": "2026-12-13",
  "ultimo_total": 34,
  "vistos": {
