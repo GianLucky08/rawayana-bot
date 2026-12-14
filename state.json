@@ -26,6 +26,11 @@
    "fuente": "CR Hoy",
    "titulo": "Reembolsarán entradas a quienes no pudieron ingresar al concierto de Rawayana - CR Hoy",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjgxbVZGck5Wc3ROZDFwSFlldXNINDdJSDZ2UzJoVkVYMVlfZTRJUzE0bGVnQWdoSGNZV2h3MndzT2Ntc2hVaWlrM2ZQVE1QYWJKM09MMjU3bzBZeTVqYWdQeUJXdXpfcnhBX1FJdWhBMG5wYkl5Vjh2UFB0UnZQVldWOTZkS19BU0g2M0ZhYVFuYWhXNWVCUUJ6VTBoYXE4Z2N0d3hwUFNWTEJqQ1Q3X3lBWkRwUjlrZmstSkRkbFl5OHIzYlJV?oc=5"
+  },
+  {
+   "fuente": "Teletica",
+   "titulo": "¿No pudo entrar al concierto de Rawayana? Productoras devolverán dinero de entradas - Teletica",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd01YTzNjOE9FdXJvYUFMNmFGWnV5SF9kSDJfUHRoR0ZFaXZxazk0eFlBa1FiX0U3RG1saW40OG12STdGU0VTaTQzSzNtdjF4d3IwT2c1OFYwV1lDc3VqTFVsenVZenJmOHV0U3JmcVRGOWhMRVE4d3owZE1YeVZYNWtSMDlwUnpSeU12bDZlNm9fMU44M1dSWnhmemhiOTRYZkV3YVphN3U0VHdwS3JQVncxcWYyS1hrNkwxd1g4c1dZcW5Zd21jaA?oc=5"
   }
  ],
  "pendiente": null,
@@ -140,8 +145,8 @@
    "nombre": "El Universal"
   },
   "rss_La Patilla": {
-   "error": "bloqueado por Cloudflare",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -222,7 +227,7 @@
   }
  },
  "tg_offset": 280918108,
- "ultimo_ok": 28,
+ "ultimo_ok": 29,
  "ultimo_resumen": "2026-12-13",
  "ultimo_total": 34,
  "vistos": {
@@ -246,6 +251,13 @@
    "t": "2026-12-10T15:04:07.391975+00:00",
    "titulo": "Despliegan cartel de Rawayana por los conciertos \"¿Dónde es el after?\" en Caracas",
    "url": "https://meridiano.net/farandula/despliegan-cartel-de-rawayana-por-los-conciertos-donde-es-el-after-en-caracas-20261210104400"
+  },
+  "rss:no pudo entrar al concierto de rawayana productoras devolverán dinero de entradas teletica": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-14T20:38:55.647259+00:00",
+   "titulo": "¿No pudo entrar al concierto de Rawayana? Productoras devolverán dinero de entradas - Teletica",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd01YTzNjOE9FdXJvYUFMNmFGWnV5SF9kSDJfUHRoR0ZFaXZxazk0eFlBa1FiX0U3RG1saW40OG12STdGU0VTaTQzSzNtdjF4d3IwT2c1OFYwV1lDc3VqTFVsenVZenJmOHV0U3JmcVRGOWhMRVE4d3owZE1YeVZYNWtSMDlwUnpSeU12bDZlNm9fMU44M1dSWnhmemhiOTRYZkV3YVphN3U0VHdwS3JQVncxcWYyS1hrNkwxd1g4c1dZcW5Zd21jaA?oc=5"
   },
   "rss:rawayana advierte estafas en compra de sus entradas el periódico de monagas": {
    "estado": null,
