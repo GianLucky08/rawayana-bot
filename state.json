@@ -83,8 +83,8 @@
    "nombre": "Google News #1"
   },
   "gnews_1": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #2"
   },
   "gnews_2": {
@@ -93,8 +93,8 @@
    "nombre": "Google News #3"
   },
   "gnews_3": {
-   "error": "HTTP 429",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Google News #4"
   },
   "liveri_home": {
