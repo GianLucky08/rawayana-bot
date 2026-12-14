@@ -88,13 +88,13 @@
    "nombre": "Google News #2"
   },
   "gnews_2": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #3"
   },
   "gnews_3": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #4"
   },
   "liveri_home": {
@@ -145,8 +145,8 @@
    "nombre": "El Universal"
   },
   "rss_La Patilla": {
-   "error": null,
-   "fallos": 0,
+   "error": "bloqueado por Cloudflare",
+   "fallos": 1,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -227,7 +227,7 @@
   }
  },
  "tg_offset": 280918108,
- "ultimo_ok": 29,
+ "ultimo_ok": 26,
  "ultimo_resumen": "2026-12-13",
  "ultimo_total": 34,
  "vistos": {
