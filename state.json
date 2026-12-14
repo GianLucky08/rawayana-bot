@@ -136,7 +136,7 @@
   },
   "rss_La Patilla": {
    "error": "bloqueado por Cloudflare",
-   "fallos": 5,
+   "fallos": 6,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -146,7 +146,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 502",
-   "fallos": 3,
+   "fallos": 4,
    "nombre": "Últimas Noticias"
   },
   "seated": {
