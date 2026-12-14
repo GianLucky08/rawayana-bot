@@ -191,8 +191,8 @@
    "nombre": "Passline (sitemap)"
   },
   "sitemap_Ticketmundo": {
-   "error": "HTTP 503",
-   "fallos": 1,
+   "error": "sin conexión (ReadTimeout)",
+   "fallos": 2,
    "nombre": "Ticketmundo (sitemap)"
   },
   "sitemap_Ticketplate": {
@@ -207,7 +207,7 @@
   },
   "ticketmundo_home": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "Ticketmundo (portada)"
   },
   "ticketplate_api": {
