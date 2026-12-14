@@ -31,6 +31,11 @@
    "fuente": "Teletica",
    "titulo": "¿No pudo entrar al concierto de Rawayana? Productoras devolverán dinero de entradas - Teletica",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd01YTzNjOE9FdXJvYUFMNmFGWnV5SF9kSDJfUHRoR0ZFaXZxazk0eFlBa1FiX0U3RG1saW40OG12STdGU0VTaTQzSzNtdjF4d3IwT2c1OFYwV1lDc3VqTFVsenVZenJmOHV0U3JmcVRGOWhMRVE4d3owZE1YeVZYNWtSMDlwUnpSeU12bDZlNm9fMU44M1dSWnhmemhiOTRYZkV3YVphN3U0VHdwS3JQVncxcWYyS1hrNkwxd1g4c1dZcW5Zd21jaA?oc=5"
+  },
+  {
+   "fuente": "El Diario",
+   "titulo": "Rawayana en Caracas: estos son los precios de las entradas para sus tres conciertos en 2027",
+   "url": "https://eldiario.com/2026/12/14/rawayana-conciertos-caracas-2027/"
   }
  ],
  "pendiente": null,
@@ -192,7 +197,7 @@
   },
   "sitemap_Ticketmundo": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 2,
+   "fallos": 3,
    "nombre": "Ticketmundo (sitemap)"
   },
   "sitemap_Ticketplate": {
@@ -207,7 +212,7 @@
   },
   "ticketmundo_home": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 2,
+   "fallos": 3,
    "nombre": "Ticketmundo (portada)"
   },
   "ticketplate_api": {
@@ -279,6 +284,13 @@
    "t": "2026-12-10T17:25:13.951478+00:00",
    "titulo": "Rawayana en Caracas: esta entidad bancaria tendría la preventa exclusiva de las entradas - Meridiano.net",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNzJGOWR6SE9uZVRGem1zcWd6dXZZOWtNZF9zZlVsemZTRzNVRm1tUHZKZzRkZVgwMXZPZEJRdWx4dGR0TlBqZ0YtWFprdEh4UE5adHByTlh5dXdTYW5VdW05X0puT1dOWkZ6R2hJMTUtVzAyM3BvU3NwS2xONDNvY3NRWGZfTnZvampzTUo3QkxzU3VpY29ISk1PNUkzTWdmWG9aQW5tYkdPYUNFUzYwZjRLWlVOeXJ4WmdMTHZSTTRMUmVWc0g3STY3d2tMbU3SAdQBQVVfeXFMTlIzSzNrTXJrT0NfeFhaa0k1RjU3MTIzX1JlVjFRTWNpalpLR2dRUEczZ1Z1OHlXQ25FUHBoZW1FcDZNODlPblBFbExSM1RNUng2LS1lQUFIMW5Sdlh4dHAxNHFVWXN1ajVWUTZyVHZCNFFhYjV5enhseEFfUFpCcXdGaXdVUGJFSEpmMXp1Sjl4RHJnRmNnV2tUaFVBNGE0Wk5SZ2YtUFhvR0ZraUZYTHNyVEQ1ZldOYWhNZXlwZ1dzX1N2OFVZTmxtVW5HX3lmUFBQb0Y?oc=5"
+  },
+  "rss:rawayana en caracas estos son los precios de las entradas para sus tres conciertos en 2027": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-14T22:17:56.703729+00:00",
+   "titulo": "Rawayana en Caracas: estos son los precios de las entradas para sus tres conciertos en 2027",
+   "url": "https://eldiario.com/2026/12/14/rawayana-conciertos-caracas-2027/"
   },
   "rss:rawayana revela precios para sus conciertos en el monumental de caracas la prensa de monag": {
    "estado": null,
