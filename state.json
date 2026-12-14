@@ -61,6 +61,11 @@
    "fuente": "El Pitazo",
    "titulo": "Rawayana confirma conciertos en Caracas: conoce las fechas y los precios",
    "url": "https://elpitazo.net/espectaculos/rawayana-confirma-conciertos-en-caracas-conoce-las-fechas-y-los-precios/"
+  },
+  {
+   "fuente": "El Pitazo",
+   "titulo": "Rawayana confirma conciertos en Caracas: conoce las fechas y los precios - El Pitazo",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0tNWDFxdFVZM2NlYjdmVURZTllVNmh1YXBpTWl5SHpvTEM2QzcxU0V4Tmt0elpaZkdXSW1ycGgwa3VZQVV4WjcyLTR0YkRkMFlkVGh5NjF2UV9xUFdtcUVKUldyOGFMMmJBNEZmcXpuUGpQN2hLVE1tX0x6cVZKVWhSYWZKQ0NpM1BRMjBYNFRLZGhEcFlUeW1FSnI5aE40WmU0bjB5WXJidw?oc=5"
   }
  ],
  "pendiente": null,
@@ -236,8 +241,8 @@
    "nombre": "Ticketmundo (eventos)"
   },
   "ticketmundo_home": {
-   "error": "sin conexión (ReadTimeout)",
-   "fallos": 7,
+   "error": null,
+   "fallos": 0,
    "nombre": "Ticketmundo (portada)"
   },
   "ticketplate_api": {
@@ -257,7 +262,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 29,
+ "ultimo_ok": 30,
  "ultimo_resumen": "2026-12-13",
  "ultimo_total": 34,
  "vistos": {
@@ -316,6 +321,13 @@
    "t": "2026-12-14T22:49:07.365216+00:00",
    "titulo": "Rawayana confirma conciertos en Caracas: conoce las fechas y los precios",
    "url": "https://elpitazo.net/espectaculos/rawayana-confirma-conciertos-en-caracas-conoce-las-fechas-y-los-precios/"
+  },
+  "rss:rawayana confirma conciertos en caracas conoce las fechas y los precios el pitazo": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-14T22:54:59.282094+00:00",
+   "titulo": "Rawayana confirma conciertos en Caracas: conoce las fechas y los precios - El Pitazo",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0tNWDFxdFVZM2NlYjdmVURZTllVNmh1YXBpTWl5SHpvTEM2QzcxU0V4Tmt0elpaZkdXSW1ycGgwa3VZQVV4WjcyLTR0YkRkMFlkVGh5NjF2UV9xUFdtcUVKUldyOGFMMmJBNEZmcXpuUGpQN2hLVE1tX0x6cVZKVWhSYWZKQ0NpM1BRMjBYNFRLZGhEcFlUeW1FSnI5aE40WmU0bjB5WXJidw?oc=5"
   },
   "rss:rawayana confirma tres conciertos en el estadio monumental de caracas para abril de 2027 e": {
    "estado": null,
