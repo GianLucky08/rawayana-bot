@@ -36,6 +36,16 @@
    "fuente": "El Diario",
    "titulo": "Rawayana en Caracas: estos son los precios de las entradas para sus tres conciertos en 2027",
    "url": "https://eldiario.com/2026/12/14/rawayana-conciertos-caracas-2027/"
+  },
+  {
+   "fuente": "Tico Urbano",
+   "titulo": "Comunicado oficial sobre la devolución de entradas del concierto de Rawayana en Costa Rica - Tico Urbano",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa1BsNm5Wblk2TkpUNWFfVUFYQUNEN0ZPeGxVSWdqdmZDRGJmVjl2TDBST0tEMWxHcm9jWngwdHBkQko4dDRkVEo5czRuRHozZ2VOel8tZGFvR0RmdGtiUkl1bW1iNE55bmpjUFNGd2szOEdKVi03Q3hDRzVwM09sLW9WWGU4UVpBdlNNUVFNZ2FzWnZGQk5obGF0MTNpVGhXWlp1dVZLUHZZdV9GbTBrdGEyODhFcElLZUlrWUU4eGdXY28?oc=5"
+  },
+  {
+   "fuente": "Notitarde",
+   "titulo": "Rawayana revela nueva fecha para concierto en Caracas y anuncia venta de entradas - Notitarde",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYTNvM3UzUWI2eW9Pdjk4MkJqWDh1R0gwMG4ycDNwb2gwSEMwTVd6VkR6Z0hDS3c3N0hFR1JDc1VXTFd1ME5QRHRiTWhTNjFrWDBrVmVIRVVURzY5XzNxZjB5Nm50ZWJkNXE3eW05bUNVYndtWDZqVDBWWTZPOTJvaTI4am45NUExU0tublFNd0o4WTh5TkF2azh4U0VIV2Y2Y1Z3RFAxNWJlRjNkRlhGQWdibm5KSk1Ud0g5RUNEZTV5Q1NBMDJER0VJU3VMd3VZ?oc=5"
   }
  ],
  "pendiente": null,
@@ -151,7 +161,7 @@
   },
   "rss_La Patilla": {
    "error": "bloqueado por Cloudflare",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -197,7 +207,7 @@
   },
   "sitemap_Ticketmundo": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 5,
+   "fallos": 6,
    "nombre": "Ticketmundo (sitemap)"
   },
   "sitemap_Ticketplate": {
@@ -212,7 +222,7 @@
   },
   "ticketmundo_home": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 5,
+   "fallos": 6,
    "nombre": "Ticketmundo (portada)"
   },
   "ticketplate_api": {
@@ -242,6 +252,13 @@
    "t": "2026-12-10T22:15:36.441859+00:00",
    "titulo": "Apareció «rawayana» en la página (0 → 1 menciones)",
    "url": "https://cusica.com/"
+  },
+  "rss:comunicado oficial sobre la devolución de entradas del concierto de rawayana en costa rica": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-14T22:36:38.333473+00:00",
+   "titulo": "Comunicado oficial sobre la devolución de entradas del concierto de Rawayana en Costa Rica - Tico Urbano",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa1BsNm5Wblk2TkpUNWFfVUFYQUNEN0ZPeGxVSWdqdmZDRGJmVjl2TDBST0tEMWxHcm9jWngwdHBkQko4dDRkVEo5czRuRHozZ2VOel8tZGFvR0RmdGtiUkl1bW1iNE55bmpjUFNGd2szOEdKVi03Q3hDRzVwM09sLW9WWGU4UVpBdlNNUVFNZ2FzWnZGQk5obGF0MTNpVGhXWlp1dVZLUHZZdV9GbTBrdGEyODhFcElLZUlrWUU4eGdXY28?oc=5"
   },
   "rss:conoce el precio de las entradas al concierto de rawayana en caracas primera edición col": {
    "estado": null,
@@ -291,6 +308,13 @@
    "t": "2026-12-14T22:17:56.703729+00:00",
    "titulo": "Rawayana en Caracas: estos son los precios de las entradas para sus tres conciertos en 2027",
    "url": "https://eldiario.com/2026/12/14/rawayana-conciertos-caracas-2027/"
+  },
+  "rss:rawayana revela nueva fecha para concierto en caracas y anuncia venta de entradas notitard": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-14T22:36:38.333487+00:00",
+   "titulo": "Rawayana revela nueva fecha para concierto en Caracas y anuncia venta de entradas - Notitarde",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYTNvM3UzUWI2eW9Pdjk4MkJqWDh1R0gwMG4ycDNwb2gwSEMwTVd6VkR6Z0hDS3c3N0hFR1JDc1VXTFd1ME5QRHRiTWhTNjFrWDBrVmVIRVVURzY5XzNxZjB5Nm50ZWJkNXE3eW05bUNVYndtWDZqVDBWWTZPOTJvaTI4am45NUExU0tublFNd0o4WTh5TkF2azh4U0VIV2Y2Y1Z3RFAxNWJlRjNkRlhGQWdibm5KSk1Ud0g5RUNEZTV5Q1NBMDJER0VJU3VMd3VZ?oc=5"
   },
   "rss:rawayana revela precios para sus conciertos en el monumental de caracas la prensa de monag": {
    "estado": null,
