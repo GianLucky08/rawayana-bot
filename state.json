@@ -18,11 +18,6 @@
  "inicio": "2026-12-10T14:37:57.572675+00:00",
  "noticias_resumen": [
   {
-   "fuente": "CR Hoy",
-   "titulo": "Reembolsarán entradas a quienes no pudieron ingresar al concierto de Rawayana - CR Hoy",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjgxbVZGck5Wc3ROZDFwSFlldXNINDdJSDZ2UzJoVkVYMVlfZTRJUzE0bGVnQWdoSGNZV2h3MndzT2Ntc2hVaWlrM2ZQVE1QYWJKM09MMjU3bzBZeTVqYWdQeUJXdXpfcnhBX1FJdWhBMG5wYkl5Vjh2UFB0UnZQVldWOTZkS19BU0g2M0ZhYVFuYWhXNWVCUUJ6VTBoYXE4Z2N0d3hwUFNWTEJqQ1Q3X3lBWkRwUjlrZmstSkRkbFl5OHIzYlJV?oc=5"
-  },
-  {
    "fuente": "Teletica",
    "titulo": "¿No pudo entrar al concierto de Rawayana? Productoras devolverán dinero de entradas - Teletica",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd01YTzNjOE9FdXJvYUFMNmFGWnV5SF9kSDJfUHRoR0ZFaXZxazk0eFlBa1FiX0U3RG1saW40OG12STdGU0VTaTQzSzNtdjF4d3IwT2c1OFYwV1lDc3VqTFVsenVZenJmOHV0U3JmcVRGOWhMRVE4d3owZE1YeVZYNWtSMDlwUnpSeU12bDZlNm9fMU44M1dSWnhmemhiOTRYZkV3YVphN3U0VHdwS3JQVncxcWYyS1hrNkwxd1g4c1dZcW5Zd21jaA?oc=5"
@@ -66,6 +61,11 @@
    "fuente": "Alnavío",
    "titulo": "Oficial: Revelaron las fechas, los precios y el lugar donde será el show de Rawayana en Caracas - Alnavío",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdzM2N25ZTXl0NVFLdkxzXzl3ZFF4R3FvNG5vb3JrSlVWTkc0NW9wM3ozSXFvMVQ2S09KelVpQW5XZ1p3aFVDT19BYlM1SmktMURjZ0UwLW9WM0owcGVtVURfUHJYeUFBVnQxa0I2ZllGcHhYcjlhSTM2X2VHWEJkRjIxSXJVZ3E5V2hOZlc1b1VKd1JGTm9NeUVZU1ZYS2lJQjFwQl9aLTBIX1FmV08wbGd1MA?oc=5"
+  },
+  {
+   "fuente": "La Nación Costa Rica",
+   "titulo": "Move Concerts y Jogo anuncian reembolso de entradas a quienes no lograron ingresar al concierto de Rawayana - La Nación Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFFscXB6bC1ueW93cFYtN0M3aXVsanNpLU5HMlJNMXg5czg3YnE5NmswcWwzN1JRb2N1YTlaeHA2YVA3Uk94YzdtZWEtQV94OFB3OFNfcTZTSmxzMFl5LWZqY0w4ZDZwanhYT0RYaGdNUlFjVmdMMU00MmlCcUFsak1DVzQ4WW9FMm1PdlVhZWtuMmFlbHZzdUJqV0J6MnhUdmEyTzJORQ?oc=5"
   }
  ],
  "pendiente": null,
@@ -123,13 +123,13 @@
    "nombre": "Google News #2"
   },
   "gnews_2": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #3"
   },
   "gnews_3": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #4"
   },
   "liveri_home": {
@@ -262,7 +262,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 31,
+ "ultimo_ok": 29,
  "ultimo_resumen": "2026-12-13",
  "ultimo_total": 34,
  "vistos": {
@@ -300,6 +300,13 @@
    "t": "2026-12-14T22:42:54.589379+00:00",
    "titulo": "El esperado regreso de Rawayana a Venezuela ya tiene fechas, precios y localidades",
    "url": "https://lapatilla.com/2026/12/14/el-esperado-regreso-de-rawayana-a-venezuela-ya-tiene-fechas-precios-y-localidades/"
+  },
+  "rss:move concerts y jogo anuncian reembolso de entradas a quienes no lograron ingresar al conc": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-14T23:11:09.606607+00:00",
+   "titulo": "Move Concerts y Jogo anuncian reembolso de entradas a quienes no lograron ingresar al concierto de Rawayana - La Nación Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFFscXB6bC1ueW93cFYtN0M3aXVsanNpLU5HMlJNMXg5czg3YnE5NmswcWwzN1JRb2N1YTlaeHA2YVA3Uk94YzdtZWEtQV94OFB3OFNfcTZTSmxzMFl5LWZqY0w4ZDZwanhYT0RYaGdNUlFjVmdMMU00MmlCcUFsak1DVzQ4WW9FMm1PdlVhZWtuMmFlbHZzdUJqV0J6MnhUdmEyTzJORQ?oc=5"
   },
   "rss:no pudo entrar al concierto de rawayana productoras devolverán dinero de entradas teletica": {
    "estado": null,
