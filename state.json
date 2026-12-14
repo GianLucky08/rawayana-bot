@@ -16,7 +16,13 @@
   "rawayana_com_links": []
  },
  "inicio": "2026-12-10T14:37:57.572675+00:00",
- "noticias_resumen": [],
+ "noticias_resumen": [
+  {
+   "fuente": "El Periódico de Monagas",
+   "titulo": "Rawayana advierte estafas en compra de sus entradas - El Periódico de Monagas",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWTZqVnU1TGUyMmNDNk9WbWo1ZWxiUG5ENWpod2w5UVRYRGNEbUdYVXlpb1ZzNTMtSXVZQXVMOHhzOUw2Q0JRWW1WNllEZC14NU9OSUV2SEh5R19kbzJ2RmVzVC1sNUhnZmxGTUdpa2t6LTJqZjliY2JpWi1ES0FGOWxnVnpIdE41MGZnX3Fkcnd2RU5YeHU1bXhwa1dVQnhXb0RsblpkZw?oc=5"
+  }
+ ],
  "pendiente": null,
  "probables": {
   "https://cusica.com/products/donde-es-el-after": false,
@@ -235,6 +241,13 @@
    "t": "2026-12-10T15:04:07.391975+00:00",
    "titulo": "Despliegan cartel de Rawayana por los conciertos \"¿Dónde es el after?\" en Caracas",
    "url": "https://meridiano.net/farandula/despliegan-cartel-de-rawayana-por-los-conciertos-donde-es-el-after-en-caracas-20261210104400"
+  },
+  "rss:rawayana advierte estafas en compra de sus entradas el periódico de monagas": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-14T04:43:27.563261+00:00",
+   "titulo": "Rawayana advierte estafas en compra de sus entradas - El Periódico de Monagas",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWTZqVnU1TGUyMmNDNk9WbWo1ZWxiUG5ENWpod2w5UVRYRGNEbUdYVXlpb1ZzNTMtSXVZQXVMOHhzOUw2Q0JRWW1WNllEZC14NU9OSUV2SEh5R19kbzJ2RmVzVC1sNUhnZmxGTUdpa2t6LTJqZjliY2JpWi1ES0FGOWxnVnpIdE41MGZnX3Fkcnd2RU5YeHU1bXhwa1dVQnhXb0RsblpkZw?oc=5"
   },
   "rss:rawayana en caracas esta entidad bancaria tendría la preventa exclusiva de las entradas": {
    "estado": null,
