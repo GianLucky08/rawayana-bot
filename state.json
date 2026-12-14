@@ -46,6 +46,11 @@
    "fuente": "Notitarde",
    "titulo": "Rawayana revela nueva fecha para concierto en Caracas y anuncia venta de entradas - Notitarde",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYTNvM3UzUWI2eW9Pdjk4MkJqWDh1R0gwMG4ycDNwb2gwSEMwTVd6VkR6Z0hDS3c3N0hFR1JDc1VXTFd1ME5QRHRiTWhTNjFrWDBrVmVIRVVURzY5XzNxZjB5Nm50ZWJkNXE3eW05bUNVYndtWDZqVDBWWTZPOTJvaTI4am45NUExU0tublFNd0o4WTh5TkF2azh4U0VIV2Y2Y1Z3RFAxNWJlRjNkRlhGQWdibm5KSk1Ud0g5RUNEZTV5Q1NBMDJER0VJU3VMd3VZ?oc=5"
+  },
+  {
+   "fuente": "La Patilla",
+   "titulo": "El esperado regreso de Rawayana a Venezuela ya tiene fechas, precios y localidades",
+   "url": "https://lapatilla.com/2026/12/14/el-esperado-regreso-de-rawayana-a-venezuela-ya-tiene-fechas-precios-y-localidades/"
   }
  ],
  "pendiente": null,
@@ -160,8 +165,8 @@
    "nombre": "El Universal"
   },
   "rss_La Patilla": {
-   "error": "bloqueado por Cloudflare",
-   "fallos": 2,
+   "error": null,
+   "fallos": 0,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -207,7 +212,7 @@
   },
   "sitemap_Ticketmundo": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 6,
+   "fallos": 7,
    "nombre": "Ticketmundo (sitemap)"
   },
   "sitemap_Ticketplate": {
@@ -222,7 +227,7 @@
   },
   "ticketmundo_home": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 6,
+   "fallos": 7,
    "nombre": "Ticketmundo (portada)"
   },
   "ticketplate_api": {
@@ -242,7 +247,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 28,
+ "ultimo_ok": 29,
  "ultimo_resumen": "2026-12-13",
  "ultimo_total": 34,
  "vistos": {
@@ -273,6 +278,13 @@
    "t": "2026-12-10T15:04:07.391975+00:00",
    "titulo": "Despliegan cartel de Rawayana por los conciertos \"¿Dónde es el after?\" en Caracas",
    "url": "https://meridiano.net/farandula/despliegan-cartel-de-rawayana-por-los-conciertos-donde-es-el-after-en-caracas-20261210104400"
+  },
+  "rss:el esperado regreso de rawayana a venezuela ya tiene fechas precios y localidades": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-14T22:42:54.589379+00:00",
+   "titulo": "El esperado regreso de Rawayana a Venezuela ya tiene fechas, precios y localidades",
+   "url": "https://lapatilla.com/2026/12/14/el-esperado-regreso-de-rawayana-a-venezuela-ya-tiene-fechas-precios-y-localidades/"
   },
   "rss:no pudo entrar al concierto de rawayana productoras devolverán dinero de entradas teletica": {
    "estado": null,
