@@ -21,6 +21,11 @@
    "fuente": "El Periódico de Monagas",
    "titulo": "Rawayana advierte estafas en compra de sus entradas - El Periódico de Monagas",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWTZqVnU1TGUyMmNDNk9WbWo1ZWxiUG5ENWpod2w5UVRYRGNEbUdYVXlpb1ZzNTMtSXVZQXVMOHhzOUw2Q0JRWW1WNllEZC14NU9OSUV2SEh5R19kbzJ2RmVzVC1sNUhnZmxGTUdpa2t6LTJqZjliY2JpWi1ES0FGOWxnVnpIdE41MGZnX3Fkcnd2RU5YeHU1bXhwa1dVQnhXb0RsblpkZw?oc=5"
+  },
+  {
+   "fuente": "CR Hoy",
+   "titulo": "Reembolsarán entradas a quienes no pudieron ingresar al concierto de Rawayana - CR Hoy",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjgxbVZGck5Wc3ROZDFwSFlldXNINDdJSDZ2UzJoVkVYMVlfZTRJUzE0bGVnQWdoSGNZV2h3MndzT2Ntc2hVaWlrM2ZQVE1QYWJKM09MMjU3bzBZeTVqYWdQeUJXdXpfcnhBX1FJdWhBMG5wYkl5Vjh2UFB0UnZQVldWOTZkS19BU0g2M0ZhYVFuYWhXNWVCUUJ6VTBoYXE4Z2N0d3hwUFNWTEJqQ1Q3X3lBWkRwUjlrZmstSkRkbFl5OHIzYlJV?oc=5"
   }
  ],
  "pendiente": null,
@@ -135,8 +140,8 @@
    "nombre": "El Universal"
   },
   "rss_La Patilla": {
-   "error": null,
-   "fallos": 0,
+   "error": "bloqueado por Cloudflare",
+   "fallos": 1,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -217,7 +222,7 @@
   }
  },
  "tg_offset": 280918108,
- "ultimo_ok": 29,
+ "ultimo_ok": 28,
  "ultimo_resumen": "2026-12-13",
  "ultimo_total": 34,
  "vistos": {
@@ -269,6 +274,13 @@
    "t": "2026-12-10T14:48:45.887343+00:00",
    "titulo": "Rawayana revela precios para sus conciertos en el Monumental de Caracas - La Prensa de Monagas",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnJDaGI3dlZ4TUMyZHZLRmc5Ynl4UGJaUV9tTmVQdlZtaTVlLUJhbHJXYjA2ZWlBaWF0TmxVVkFXZzBYdmVIQnI2YWNGbGpuLXBZVUZNQ3lrRUZPWkdpWEx0WmxuWDVKWU8xdWZKbGpNOUhUMFpJaEI5dTh2LUhfN0o4OGYya29oaTEzbXFpM0pnOHBYbktLM3V2RXZoNXd3Sm1BcQ?oc=5"
+  },
+  "rss:reembolsarán entradas a quienes no pudieron ingresar al concierto de rawayana cr hoy": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-14T19:29:04.768458+00:00",
+   "titulo": "Reembolsarán entradas a quienes no pudieron ingresar al concierto de Rawayana - CR Hoy",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjgxbVZGck5Wc3ROZDFwSFlldXNINDdJSDZ2UzJoVkVYMVlfZTRJUzE0bGVnQWdoSGNZV2h3MndzT2Ntc2hVaWlrM2ZQVE1QYWJKM09MMjU3bzBZeTVqYWdQeUJXdXpfcnhBX1FJdWhBMG5wYkl5Vjh2UFB0UnZQVldWOTZkS19BU0g2M0ZhYVFuYWhXNWVCUUJ6VTBoYXE4Z2N0d3hwUFNWTEJqQ1Q3X3lBWkRwUjlrZmstSkRkbFl5OHIzYlJV?oc=5"
   },
   "rss:revelan los precios oficiales para los conciertos de rawayana en caracas notitarde": {
    "estado": null,
