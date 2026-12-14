@@ -197,7 +197,7 @@
   },
   "sitemap_Ticketmundo": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 3,
+   "fallos": 4,
    "nombre": "Ticketmundo (sitemap)"
   },
   "sitemap_Ticketplate": {
@@ -212,7 +212,7 @@
   },
   "ticketmundo_home": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 3,
+   "fallos": 4,
    "nombre": "Ticketmundo (portada)"
   },
   "ticketplate_api": {
