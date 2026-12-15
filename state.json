@@ -21,6 +21,11 @@
    "fuente": "Noticias de Aquí",
    "titulo": "Rawayana anuncia tres conciertos en Caracas para abril de 2027. Las entradas estarán disponibles a partir del 22 de diciembre - Noticias de Aquí",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMm9iUFRhcElHV1ZjRzVmWDB2LTFSU1pOWE1pZDNyOV92VVdWN0xHemg1Y243endGb01UZ2xHTVllNFhEOF9oNjlZQVluUW54UGFOM3dUeVhzZVJkdUdsU3U3R0JyZHpuOGJaZjZuM3plZVpUTmlqZjlwWTA0UFJQSFJ1WUVOZlBzc0hhSWxodjFSbFlrTXpLZ1BENTkzOFd0SVY4XzBNazJ6Y21Gd0RCQ0pyYWVjSWZEUjlwVTlCbGVZT0E1QUN1cWY4bmhldnB0R1JHTUV6X3l4MFdHQy10NW5KZjBsN2FSNU9lcnRQckcxWWw1?oc=5"
+  },
+  {
+   "fuente": "El Nacional",
+   "titulo": "Rawayana anuncia tres conciertos en el Estadio Monumental de Caracas para abril: estos son los precios de las entradas - El Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWUJaY2pqNGd4UUt3M3lwWXQ5Ym1zVG10djhRdVVLeE9qWTF6cXh0RXpKRnoxcUpPbER1REtha29MWUFDNUZVS2VGZmhrcmVpR2dpZ2cwSUoyLUFLVXJjRm1FZ3VqNUViX2gwY0k0WXRXNDFMYzJTUkxIa2JHN1lXQ3pIZ0pkWTdhMlBuaXZXSHRGR0xPcVZ6TTRwQVVuU21QcEdyZ1B6T0FHRk45Si15MkhHcFlReHlzTzlVbVhYNkxBYllncEN5c1QwbmtFWnQ3cHkyQUdwTXVmclBCbzJRZ09TMFpRTFZZN3JFMXJZODRka1k?oc=5"
   }
  ],
  "pendiente": null,
@@ -135,8 +140,8 @@
    "nombre": "El Universal"
   },
   "rss_La Patilla": {
-   "error": "bloqueado por Cloudflare",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -145,8 +150,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 502",
+   "fallos": 1,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -317,6 +322,13 @@
    "nivel": "resumen",
    "t": "2026-12-14T23:59:40.433306+00:00",
    "titulo": "Rawayana anuncia tres conciertos en el Estadio Monumental de Caracas para abril de 2027: estos son los precios de las entradas - El Nacional",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWUJaY2pqNGd4UUt3M3lwWXQ5Ym1zVG10djhRdVVLeE9qWTF6cXh0RXpKRnoxcUpPbER1REtha29MWUFDNUZVS2VGZmhrcmVpR2dpZ2cwSUoyLUFLVXJjRm1FZ3VqNUViX2gwY0k0WXRXNDFMYzJTUkxIa2JHN1lXQ3pIZ0pkWTdhMlBuaXZXSHRGR0xPcVZ6TTRwQVVuU21QcEdyZ1B6T0FHRk45Si15MkhHcFlReHlzTzlVbVhYNkxBYllncEN5c1QwbmtFWnQ3cHkyQUdwTXVmclBCbzJRZ09TMFpRTFZZN3JFMXJZODRka1k?oc=5"
+  },
+  "rss:rawayana anuncia tres conciertos en el estadio monumental de caracas para abril estos son ": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-15T01:32:55.469302+00:00",
+   "titulo": "Rawayana anuncia tres conciertos en el Estadio Monumental de Caracas para abril: estos son los precios de las entradas - El Nacional",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWUJaY2pqNGd4UUt3M3lwWXQ5Ym1zVG10djhRdVVLeE9qWTF6cXh0RXpKRnoxcUpPbER1REtha29MWUFDNUZVS2VGZmhrcmVpR2dpZ2cwSUoyLUFLVXJjRm1FZ3VqNUViX2gwY0k0WXRXNDFMYzJTUkxIa2JHN1lXQ3pIZ0pkWTdhMlBuaXZXSHRGR0xPcVZ6TTRwQVVuU21QcEdyZ1B6T0FHRk45Si15MkhHcFlReHlzTzlVbVhYNkxBYllncEN5c1QwbmtFWnQ3cHkyQUdwTXVmclBCbzJRZ09TMFpRTFZZN3JFMXJZODRka1k?oc=5"
   },
   "rss:rawayana confirma conciertos en caracas conoce las fechas y los precios": {
