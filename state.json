@@ -54,7 +54,7 @@
   }
  ],
  "pendiente": {
-  "avisado_timeout": false,
+  "avisado_timeout": true,
   "t": "2026-12-15T16:58:38.892516+00:00"
  },
  "probables": {
@@ -178,8 +178,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": "HTTP 502",
-   "fallos": 2,
+   "error": null,
+   "fallos": 0,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -250,7 +250,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 30,
+ "ultimo_ok": 31,
  "ultimo_resumen": "2026-12-14",
  "ultimo_total": 34,
  "vistos": {
