@@ -51,6 +51,11 @@
    "fuente": "El Aragueño",
    "titulo": "Rawayana anuncia tres conciertos en el Monumental: Conoce los precios de las entradas - El Aragueño",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjNFRC1WZ3BnN1YtUE5qMm5CdDdGYXRMOHpCQnJzZi1kaWtjbkMwNktuaWh6MXdkTC1EZFlSZUxmWnZ6bWhJVGhiWW9GcnZGUmdDc19hR3NuVldjVGp2aVU0YUR0RGFaZnJmcEpBQlNOVzM1SE0zb2pJb2dnSDF0OHliX2ZhOVhEVjJOUE5nOHRIU1dydm11MjRFLWZtWXdCRTFwXy1tbWF2Qmk0NmY1SQ?oc=5"
+  },
+  {
+   "fuente": "Diario Extra",
+   "titulo": "Festival Origen 2027 en Quito confirma a Rawayana y Álvaro Díaz: cartel y entradas - Diario Extra",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOHVXQ2xPMlN1M3dIeEx5LTF1VEo0WnN4LVBIY1RzWWtxUGx5LTYtRkZGM1NJdXByRVpyZE9kQkY5SXB3RkJNcXlraHlaSW1IRDdlMEwyY3RxeFdaZWEzS0c1cXMxbmZEWjRyOXdmR2x0WlV5dzdyQVNlLW9lWnF3NkJLcDZCQ18wZ2xCX2kwZENHYjNJbXJSZ0pqYm9Kd2pmWjROdUxvQ2wtX3pSWjMzY3hWaEl1RElYdmNLNWFzWFHSAcYBQVVfeXFMTm5yVFh0NnNmSV9YU0oySjNDaDUzN2IwM3lmQXpVTmUzTHdvWmJRQ2NjLVU3UzBVZENrT1VOQjZna2JYY1pranRFNE10QWhFaWl1TlVzT3liQVU4TUlWZlM4RnpOZ1lncFMxZEtHMTRlTVhWZk9OeVAySE54Z01JelZrOFZENHo1TUE2UTVVT3R4Ynl4R3BvTlJ6TU1yWXE1QUc5cVFyVTNCS1VpaFlKZkx4YVRHUE1sV0hGcE5SbGxCVzVMUkNR?oc=5"
   }
  ],
  "pendiente": {
@@ -179,7 +184,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 502",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -323,6 +328,13 @@
    "t": "2026-12-15T02:54:39.087930+00:00",
    "titulo": "El esperado regreso de Rawayana a Venezuela ya tiene fechas, precios y localidades - LaPatilla.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0JuT3huTUx5NEpBVkRRanpLanhRWDFOTXZ2MjNPXzd3LUdWN2ZVVnVENzhwQV91RWVMM0dORGpFWm45VzE1N1FQRWRSaTdZNUJGWHg4NFl3TGp2U05sV2U0Y2J1NzhJRjFUNkFGdEZXU0Vqa1RfNlNHYVVtZkYwQ0E5enlmVjh3OEd2S1RPZkhjWENuc3JQLXFEUnZTaW5NSGJibXlCdmZHcHl3R0lrTGRmT3lsdw?oc=5"
+  },
+  "rss:festival origen 2027 en quito confirma a rawayana y álvaro díaz cartel y entradas diario e": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-15T19:10:10.946750+00:00",
+   "titulo": "Festival Origen 2027 en Quito confirma a Rawayana y Álvaro Díaz: cartel y entradas - Diario Extra",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOHVXQ2xPMlN1M3dIeEx5LTF1VEo0WnN4LVBIY1RzWWtxUGx5LTYtRkZGM1NJdXByRVpyZE9kQkY5SXB3RkJNcXlraHlaSW1IRDdlMEwyY3RxeFdaZWEzS0c1cXMxbmZEWjRyOXdmR2x0WlV5dzdyQVNlLW9lWnF3NkJLcDZCQ18wZ2xCX2kwZENHYjNJbXJSZ0pqYm9Kd2pmWjROdUxvQ2wtX3pSWjMzY3hWaEl1RElYdmNLNWFzWFHSAcYBQVVfeXFMTm5yVFh0NnNmSV9YU0oySjNDaDUzN2IwM3lmQXpVTmUzTHdvWmJRQ2NjLVU3UzBVZENrT1VOQjZna2JYY1pranRFNE10QWhFaWl1TlVzT3liQVU4TUlWZlM4RnpOZ1lncFMxZEtHMTRlTVhWZk9OeVAySE54Z01JelZrOFZENHo1TUE2UTVVT3R4Ynl4R3BvTlJ6TU1yWXE1QUc5cVFyVTNCS1VpaFlKZkx4YVRHUE1sV0hGcE5SbGxCVzVMUkNR?oc=5"
   },
   "rss:move concerts y jogo anuncian reembolso de entradas a quienes no lograron ingresar al conc": {
    "estado": null,
