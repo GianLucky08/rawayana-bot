@@ -31,6 +31,11 @@
    "fuente": "LaPatilla.com",
    "titulo": "El esperado regreso de Rawayana a Venezuela ya tiene fechas, precios y localidades - LaPatilla.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0JuT3huTUx5NEpBVkRRanpLanhRWDFOTXZ2MjNPXzd3LUdWN2ZVVnVENzhwQV91RWVMM0dORGpFWm45VzE1N1FQRWRSaTdZNUJGWHg4NFl3TGp2U05sV2U0Y2J1NzhJRjFUNkFGdEZXU0Vqa1RfNlNHYVVtZkYwQ0E5enlmVjh3OEd2S1RPZkhjWENuc3JQLXFEUnZTaW5NSGJibXlCdmZHcHl3R0lrTGRmT3lsdw?oc=5"
+  },
+  {
+   "fuente": "La Prensa de Monagas",
+   "titulo": "Rawayana advierte sobre estafas con entradas y lanza su propia productora - La Prensa de Monagas",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOekRKY096VjY5TGVqQUdfRjRMU0VXQTdMSFh4eGlJMmNpekdRWm1Fa29MREl2OERDVUY2LXlNQlBfSm5HcE1IT3Z4NHd1Tm01VExmS0d1R1hROFlNb3RKei1tQl9yWHJWNUxPZW5lVTluZmNtbDZIWEZtVW5BR1ZwMFd6RjBDa0dvSUdkdjB1ZXFlZDNmUUx0YjB6MFpVTWdxUG9OWnYwWQ?oc=5"
   }
  ],
  "pendiente": null,
@@ -156,7 +161,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 202",
-   "fallos": 5,
+   "fallos": 6,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -321,6 +326,13 @@
    "t": "2026-12-14T04:43:27.563261+00:00",
    "titulo": "Rawayana advierte estafas en compra de sus entradas - El Periódico de Monagas",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWTZqVnU1TGUyMmNDNk9WbWo1ZWxiUG5ENWpod2w5UVRYRGNEbUdYVXlpb1ZzNTMtSXVZQXVMOHhzOUw2Q0JRWW1WNllEZC14NU9OSUV2SEh5R19kbzJ2RmVzVC1sNUhnZmxGTUdpa2t6LTJqZjliY2JpWi1ES0FGOWxnVnpIdE41MGZnX3Fkcnd2RU5YeHU1bXhwa1dVQnhXb0RsblpkZw?oc=5"
+  },
+  "rss:rawayana advierte sobre estafas con entradas y lanza su propia productora la prensa de mon": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-15T09:41:17.512274+00:00",
+   "titulo": "Rawayana advierte sobre estafas con entradas y lanza su propia productora - La Prensa de Monagas",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOekRKY096VjY5TGVqQUdfRjRMU0VXQTdMSFh4eGlJMmNpekdRWm1Fa29MREl2OERDVUY2LXlNQlBfSm5HcE1IT3Z4NHd1Tm01VExmS0d1R1hROFlNb3RKei1tQl9yWHJWNUxPZW5lVTluZmNtbDZIWEZtVW5BR1ZwMFd6RjBDa0dvSUdkdjB1ZXFlZDNmUUx0YjB6MFpVTWdxUG9OWnYwWQ?oc=5"
   },
   "rss:rawayana anuncia tres conciertos en caracas para abril de 2027 las entradas estarán dispon": {
    "estado": null,
