@@ -125,7 +125,7 @@
   },
   "rss_El Pitazo": {
    "error": "sin conexión (ReadTimeout)",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
