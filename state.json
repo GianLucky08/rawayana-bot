@@ -61,6 +61,11 @@
    "fuente": "El Diario",
    "titulo": "Rawayana en Caracas: así será el proceso para comprar las entradas de sus tres conciertos",
    "url": "https://eldiario.com/2026/12/15/entradas-rawayana-caracas/"
+  },
+  {
+   "fuente": "El Diario Venezuela",
+   "titulo": "Rawayana en Caracas: así será el proceso para comprar las entradas de sus tres conciertos - El Diario Venezuela",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnR0puaFJhalU0T0thOVRNd0o3Slk4dDNscDFUczJCcUQxOWV3NnlYQkVid1RCYjJOM1oxVTBnNEM5UWFEbXNFT3l5dmg4UzJ0d0xtTk9aMTJ1Tlowc1dyNDNTWnloS1V0VWc?oc=5"
   }
  ],
  "pendiente": {
@@ -167,8 +172,8 @@
    "nombre": "El Diario"
   },
   "rss_El Pitazo": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 502",
+   "fallos": 1,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
@@ -260,7 +265,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 30,
+ "ultimo_ok": 29,
  "ultimo_resumen": "2026-12-14",
  "ultimo_total": 34,
  "vistos": {
@@ -445,6 +450,13 @@
    "t": "2026-12-15T22:53:32.218907+00:00",
    "titulo": "Rawayana en Caracas: así será el proceso para comprar las entradas de sus tres conciertos",
    "url": "https://eldiario.com/2026/12/15/entradas-rawayana-caracas/"
+  },
+  "rss:rawayana en caracas así será el proceso para comprar las entradas de sus tres conciertos e": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-15T22:58:56.743346+00:00",
+   "titulo": "Rawayana en Caracas: así será el proceso para comprar las entradas de sus tres conciertos - El Diario Venezuela",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnR0puaFJhalU0T0thOVRNd0o3Slk4dDNscDFUczJCcUQxOWV3NnlYQkVid1RCYjJOM1oxVTBnNEM5UWFEbXNFT3l5dmg4UzJ0d0xtTk9aMTJ1Tlowc1dyNDNTWnloS1V0VWc?oc=5"
   },
   "rss:rawayana en caracas esta entidad bancaria tendría la preventa exclusiva de las entradas": {
    "estado": null,
