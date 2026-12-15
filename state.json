@@ -83,8 +83,8 @@
    "nombre": "Google News #1"
   },
   "gnews_1": {
-   "error": "HTTP 429",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Google News #2"
   },
   "gnews_2": {
@@ -93,8 +93,8 @@
    "nombre": "Google News #3"
   },
   "gnews_3": {
-   "error": "HTTP 429",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Google News #4"
   },
   "liveri_home": {
@@ -156,7 +156,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 502",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -227,7 +227,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 28,
+ "ultimo_ok": 30,
  "ultimo_resumen": "2026-12-14",
  "ultimo_total": 34,
  "vistos": {
