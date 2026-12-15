@@ -53,7 +53,10 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjNFRC1WZ3BnN1YtUE5qMm5CdDdGYXRMOHpCQnJzZi1kaWtjbkMwNktuaWh6MXdkTC1EZFlSZUxmWnZ6bWhJVGhiWW9GcnZGUmdDc19hR3NuVldjVGp2aVU0YUR0RGFaZnJmcEpBQlNOVzM1SE0zb2pJb2dnSDF0OHliX2ZhOVhEVjJOUE5nOHRIU1dydm11MjRFLWZtWXdCRTFwXy1tbWF2Qmk0NmY1SQ?oc=5"
   }
  ],
- "pendiente": null,
+ "pendiente": {
+  "avisado_timeout": false,
+  "t": "2026-12-15T16:58:38.892516+00:00"
+ },
  "probables": {
   "https://cusica.com/products/donde-es-el-after": false,
   "https://cusica.com/products/rawayana": false,
@@ -176,7 +179,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 502",
-   "fallos": 5,
+   "fallos": 6,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -439,6 +442,13 @@
    "t": "2026-12-14T22:17:56.703729+00:00",
    "titulo": "Rawayana en Caracas: estos son los precios de las entradas para sus tres conciertos en 2027",
    "url": "https://eldiario.com/2026/12/14/rawayana-conciertos-caracas-2027/"
+  },
+  "rss:rawayana en venezuela cómo puedes comprar las entradas sin problemas meridiano net": {
+   "estado": null,
+   "nivel": "prensa",
+   "t": "2026-12-15T16:58:38.213108+00:00",
+   "titulo": "Rawayana en Venezuela: ¿Cómo puedes comprar las entradas sin problemas? - Meridiano.net",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRENRQ1pCNDBzZ2k5U1VZTlkxWUtQbV9iUXVnYjRNeVAxbUZOaHU1X3NsSjhsT0VZUm1WZE16RDN0akwxV0lmVERZQXRfVV9yMXRRVC1Yb0R2S1FCV1l1Zm9mMG92VnZzT2NwY3RxMDQ4UGJFWWNRZkg2NTkyM0tPWWFad1Q1ZUp3LTI4VUx3SWFHWXJYcmFCRUtiNkRKdlZ2Y2o3UmlER0ZUNVVHUEFnOVAxeE1SZ9IBuwFBVV95cUxNYlpUSkg1Nzl0ZzB1dFNBUnNLaWpfODFpZGs1VzAyNEp1VVpVR3JudENpZlREZVhNdTU1RlluUWpwOXBlZkFYTks0NWlMR29lMkJlNjlGNkx0UV9oTFNRa2JMN2wyaEI1WFo2WVdibmFsM1pLUWZwanVBZ09kTFRrUzZDN1BPcWdPVFp3UEdwb0FEOGQ0Wm5Gd1ZxSzREMEZqeGdXVzFiWnFBbTF5aFJ5TXJaOERDX0dMNmpz?oc=5"
   },
   "rss:rawayana revela nueva fecha para concierto en caracas y anuncia venta de entradas notifalc": {
    "estado": null,
