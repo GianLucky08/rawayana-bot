@@ -26,6 +26,11 @@
    "fuente": "El Nacional",
    "titulo": "Rawayana anuncia tres conciertos en el Estadio Monumental de Caracas para abril: estos son los precios de las entradas - El Nacional",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWUJaY2pqNGd4UUt3M3lwWXQ5Ym1zVG10djhRdVVLeE9qWTF6cXh0RXpKRnoxcUpPbER1REtha29MWUFDNUZVS2VGZmhrcmVpR2dpZ2cwSUoyLUFLVXJjRm1FZ3VqNUViX2gwY0k0WXRXNDFMYzJTUkxIa2JHN1lXQ3pIZ0pkWTdhMlBuaXZXSHRGR0xPcVZ6TTRwQVVuU21QcEdyZ1B6T0FHRk45Si15MkhHcFlReHlzTzlVbVhYNkxBYllncEN5c1QwbmtFWnQ3cHkyQUdwTXVmclBCbzJRZ09TMFpRTFZZN3JFMXJZODRka1k?oc=5"
+  },
+  {
+   "fuente": "LaPatilla.com",
+   "titulo": "El esperado regreso de Rawayana a Venezuela ya tiene fechas, precios y localidades - LaPatilla.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0JuT3huTUx5NEpBVkRRanpLanhRWDFOTXZ2MjNPXzd3LUdWN2ZVVnVENzhwQV91RWVMM0dORGpFWm45VzE1N1FQRWRSaTdZNUJGWHg4NFl3TGp2U05sV2U0Y2J1NzhJRjFUNkFGdEZXU0Vqa1RfNlNHYVVtZkYwQ0E5enlmVjh3OEd2S1RPZkhjWENuc3JQLXFEUnZTaW5NSGJibXlCdmZHcHl3R0lrTGRmT3lsdw?oc=5"
   }
  ],
  "pendiente": null,
@@ -141,7 +146,7 @@
   },
   "rss_La Patilla": {
    "error": "bloqueado por Cloudflare",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -281,6 +286,13 @@
    "t": "2026-12-14T22:42:54.589379+00:00",
    "titulo": "El esperado regreso de Rawayana a Venezuela ya tiene fechas, precios y localidades",
    "url": "https://lapatilla.com/2026/12/14/el-esperado-regreso-de-rawayana-a-venezuela-ya-tiene-fechas-precios-y-localidades/"
+  },
+  "rss:el esperado regreso de rawayana a venezuela ya tiene fechas precios y localidades lapatill": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-15T02:54:39.087930+00:00",
+   "titulo": "El esperado regreso de Rawayana a Venezuela ya tiene fechas, precios y localidades - LaPatilla.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0JuT3huTUx5NEpBVkRRanpLanhRWDFOTXZ2MjNPXzd3LUdWN2ZVVnVENzhwQV91RWVMM0dORGpFWm45VzE1N1FQRWRSaTdZNUJGWHg4NFl3TGp2U05sV2U0Y2J1NzhJRjFUNkFGdEZXU0Vqa1RfNlNHYVVtZkYwQ0E5enlmVjh3OEd2S1RPZkhjWENuc3JQLXFEUnZTaW5NSGJibXlCdmZHcHl3R0lrTGRmT3lsdw?oc=5"
   },
   "rss:move concerts y jogo anuncian reembolso de entradas a quienes no lograron ingresar al conc": {
    "estado": null,
