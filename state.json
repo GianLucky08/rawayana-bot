@@ -141,7 +141,7 @@
   },
   "rss_La Patilla": {
    "error": "bloqueado por Cloudflare",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -191,8 +191,8 @@
    "nombre": "Ticketmundo (sitemap)"
   },
   "sitemap_Ticketplate": {
-   "error": "sin conexión (ReadTimeout)",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Ticketplate (sitemap)"
   },
   "ticketmundo_api": {
@@ -211,8 +211,8 @@
    "nombre": "Ticketplate (eventos)"
   },
   "ticketplate_home": {
-   "error": "sin conexión (ReadTimeout)",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Ticketplate (portada)"
   },
   "wp_Banesco": {
@@ -222,7 +222,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 28,
+ "ultimo_ok": 30,
  "ultimo_resumen": "2026-12-14",
  "ultimo_total": 34,
  "vistos": {
