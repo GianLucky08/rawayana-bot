@@ -88,8 +88,8 @@
    "nombre": "Google News #1"
   },
   "gnews_1": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #2"
   },
   "gnews_2": {
@@ -232,7 +232,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 30,
+ "ultimo_ok": 29,
  "ultimo_resumen": "2026-12-14",
  "ultimo_total": 34,
  "vistos": {
