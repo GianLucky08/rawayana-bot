@@ -16,7 +16,13 @@
   "rawayana_com_links": []
  },
  "inicio": "2026-12-10T14:37:57.572675+00:00",
- "noticias_resumen": [],
+ "noticias_resumen": [
+  {
+   "fuente": "Noticias de Aquí",
+   "titulo": "Rawayana anuncia tres conciertos en Caracas para abril de 2027. Las entradas estarán disponibles a partir del 22 de diciembre - Noticias de Aquí",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMm9iUFRhcElHV1ZjRzVmWDB2LTFSU1pOWE1pZDNyOV92VVdWN0xHemg1Y243endGb01UZ2xHTVllNFhEOF9oNjlZQVluUW54UGFOM3dUeVhzZVJkdUdsU3U3R0JyZHpuOGJaZjZuM3plZVpUTmlqZjlwWTA0UFJQSFJ1WUVOZlBzc0hhSWxodjFSbFlrTXpLZ1BENTkzOFd0SVY4XzBNazJ6Y21Gd0RCQ0pyYWVjSWZEUjlwVTlCbGVZT0E1QUN1cWY4bmhldnB0R1JHTUV6X3l4MFdHQy10NW5KZjBsN2FSNU9lcnRQckcxWWw1?oc=5"
+  }
+ ],
  "pendiente": null,
  "probables": {
   "https://cusica.com/products/donde-es-el-after": false,
@@ -118,8 +124,8 @@
    "nombre": "El Diario"
   },
   "rss_El Pitazo": {
-   "error": null,
-   "fallos": 0,
+   "error": "sin conexión (ReadTimeout)",
+   "fallos": 1,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
@@ -129,8 +135,8 @@
    "nombre": "El Universal"
   },
   "rss_La Patilla": {
-   "error": "bloqueado por Cloudflare",
-   "fallos": 3,
+   "error": null,
+   "fallos": 0,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -298,6 +304,13 @@
    "t": "2026-12-14T04:43:27.563261+00:00",
    "titulo": "Rawayana advierte estafas en compra de sus entradas - El Periódico de Monagas",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWTZqVnU1TGUyMmNDNk9WbWo1ZWxiUG5ENWpod2w5UVRYRGNEbUdYVXlpb1ZzNTMtSXVZQXVMOHhzOUw2Q0JRWW1WNllEZC14NU9OSUV2SEh5R19kbzJ2RmVzVC1sNUhnZmxGTUdpa2t6LTJqZjliY2JpWi1ES0FGOWxnVnpIdE41MGZnX3Fkcnd2RU5YeHU1bXhwa1dVQnhXb0RsblpkZw?oc=5"
+  },
+  "rss:rawayana anuncia tres conciertos en caracas para abril de 2027 las entradas estarán dispon": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-15T00:33:05.961609+00:00",
+   "titulo": "Rawayana anuncia tres conciertos en Caracas para abril de 2027. Las entradas estarán disponibles a partir del 22 de diciembre - Noticias de Aquí",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMm9iUFRhcElHV1ZjRzVmWDB2LTFSU1pOWE1pZDNyOV92VVdWN0xHemg1Y243endGb01UZ2xHTVllNFhEOF9oNjlZQVluUW54UGFOM3dUeVhzZVJkdUdsU3U3R0JyZHpuOGJaZjZuM3plZVpUTmlqZjlwWTA0UFJQSFJ1WUVOZlBzc0hhSWxodjFSbFlrTXpLZ1BENTkzOFd0SVY4XzBNazJ6Y21Gd0RCQ0pyYWVjSWZEUjlwVTlCbGVZT0E1QUN1cWY4bmhldnB0R1JHTUV6X3l4MFdHQy10NW5KZjBsN2FSNU9lcnRQckcxWWw1?oc=5"
   },
   "rss:rawayana anuncia tres conciertos en el estadio monumental de caracas para abril de 2027 es": {
    "estado": null,
