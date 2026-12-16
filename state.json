@@ -36,6 +36,11 @@
    "fuente": "Reporte Confidencial",
    "titulo": "Rawayana en Caracas: pasos, fechas y precios para comprar las entradas - Reporte Confidencial",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15dndNRHZsVVJhbXVNY01PaW1keTl0S2d4THZTQ2xwMFVHZFZWLVliSS0yeDIxb2hFS2k3TTFVYnBrTTlNM2xHQngtd0JYZkRoWjFzVmJPLXU1by04cW9sdEgwdzJnd9IBa0FVX3lxTE1wTjdtNWlnVjB1bmNUX0ttSTUyUmY0UFNObUlqVEF4MTJUZXdGMnA3N3p1aGpLR0N2MEFqNlpyRmVSS0kzMXhoX3JxZF82YTdlZFVIWjYyTEZLX1ZMMUl1NUlEOU5RX1p6V0pB?oc=5"
+  },
+  {
+   "fuente": "Noticia al Dia",
+   "titulo": "Conoce los detalles para comprar entradas a los conciertos de Rawayana en Caracas: Máximo cuatro boletos por persona - Noticia al Dia",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYkhVekRRUDlScVF3VDV4TGpsSHYxN3BoS2xEbXl2SW81MEhKRDhLazc4a0lUZDJxZlFVdVhaT3hvem82ZExMcHNwSmhWUmNpbFBOSmlIRjRBblZ5Q2duQzJfaXIwQ1FZTFFib1JPT2tZcndvNl9fSVc5aThKQU16U0t4WUFhNFRla29CaUxqOVRxXzNnZmRhOGR2ODJrYVRxYWFFQ01GNHktdkVjT0dwY1ItS2tKNDJKdVVrLUZ0UUUxQ2pGLWhIdXhfcXFqcjROeWhKQVdERlZ4cmFmcXZLUQ?oc=5"
   }
  ],
  "pendiente": {
@@ -164,7 +169,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 502",
-   "fallos": 1,
+   "fallos": 2,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -266,6 +271,13 @@
    "t": "2026-12-10T18:56:25.950178+00:00",
    "titulo": "Conoce el precio de las entradas al concierto de Rawayana en Caracas - Primera Edición Col",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlVXeTJMbDlhUzdGS3g3ZFJ4WGpNdGhETUhORkM0VHhqOFgwRldmYmtBUHl0SGZZTVZ5MjR3VzlXTEdKb0YzVkpTOE5EX1JlS1RnUWE4d0llSFkzS2c3Nk5SX0xpM1Z3Q1VUT3puSHpmTTJDanJQbjhsQnVNX0RDQWpUZVhwbWJTY2JyTGlaLTVhc25aOEJVZHppZlJLYndV?oc=5"
+  },
+  "rss:conoce los detalles para comprar entradas a los conciertos de rawayana en caracas máximo c": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-16T13:09:29.747788+00:00",
+   "titulo": "Conoce los detalles para comprar entradas a los conciertos de Rawayana en Caracas: Máximo cuatro boletos por persona - Noticia al Dia",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYkhVekRRUDlScVF3VDV4TGpsSHYxN3BoS2xEbXl2SW81MEhKRDhLazc4a0lUZDJxZlFVdVhaT3hvem82ZExMcHNwSmhWUmNpbFBOSmlIRjRBblZ5Q2duQzJfaXIwQ1FZTFFib1JPT2tZcndvNl9fSVc5aThKQU16U0t4WUFhNFRla29CaUxqOVRxXzNnZmRhOGR2ODJrYVRxYWFFQ01GNHktdkVjT0dwY1ItS2tKNDJKdVVrLUZ0UUUxQ2pGLWhIdXhfcXFqcjROeWhKQVdERlZ4cmFmcXZLUQ?oc=5"
   },
   "rss:despliegan cartel de rawayana por los conciertos dónde es el after en caracas": {
    "estado": null,
