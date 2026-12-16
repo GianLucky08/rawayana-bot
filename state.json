@@ -16,7 +16,13 @@
   "rawayana_com_links": []
  },
  "inicio": "2026-12-10T14:37:57.572675+00:00",
- "noticias_resumen": [],
+ "noticias_resumen": [
+  {
+   "fuente": "Alnavío",
+   "titulo": "¿Quieres comprar entradas para Rawayana? Los puntos claves que debes conocer - Alnavío",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQmhFdFhVVUtzMkw1aVJjWUt1MmlFYVV1eUk2dmtUa0ZtbjVnQXYyZGk0V2UzNWp0MDlhd3RDX1h0Nk1iZ01VdFo0X0NwVGkta2IyODdvSnRNRkUxQVllZHNTekZDSEpwS2JzQnYtR1ZtdmZwZG52NXNqR1E1OS1qbTg5NlJNMldVemhVdndIeUxaU2dhdWJpVFln?oc=5"
+  }
+ ],
  "pendiente": {
   "avisado_timeout": true,
   "t": "2026-12-15T16:58:38.892516+00:00"
@@ -80,8 +86,8 @@
    "nombre": "Google News #3"
   },
   "gnews_3": {
-   "error": "HTTP 429",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Google News #4"
   },
   "liveri_home": {
@@ -214,7 +220,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 29,
+ "ultimo_ok": 30,
  "ultimo_resumen": "2026-12-15",
  "ultimo_total": 34,
  "vistos": {
@@ -315,6 +321,13 @@
    "t": "2026-12-14T23:00:26.140332+00:00",
    "titulo": "Oficial: Revelaron las fechas, los precios y el lugar donde será el show de Rawayana en Caracas - Alnavío",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdzM2N25ZTXl0NVFLdkxzXzl3ZFF4R3FvNG5vb3JrSlVWTkc0NW9wM3ozSXFvMVQ2S09KelVpQW5XZ1p3aFVDT19BYlM1SmktMURjZ0UwLW9WM0owcGVtVURfUHJYeUFBVnQxa0I2ZllGcHhYcjlhSTM2X2VHWEJkRjIxSXJVZ3E5V2hOZlc1b1VKd1JGTm9NeUVZU1ZYS2lJQjFwQl9aLTBIX1FmV08wbGd1MA?oc=5"
+  },
+  "rss:quieres comprar entradas para rawayana los puntos claves que debes conocer alnavío": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-16T00:14:42.726669+00:00",
+   "titulo": "¿Quieres comprar entradas para Rawayana? Los puntos claves que debes conocer - Alnavío",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQmhFdFhVVUtzMkw1aVJjWUt1MmlFYVV1eUk2dmtUa0ZtbjVnQXYyZGk0V2UzNWp0MDlhd3RDX1h0Nk1iZ01VdFo0X0NwVGkta2IyODdvSnRNRkUxQVllZHNTekZDSEpwS2JzQnYtR1ZtdmZwZG52NXNqR1E1OS1qbTg5NlJNMldVemhVdndIeUxaU2dhdWJpVFln?oc=5"
   },
   "rss:rawayana advierte estafas en compra de sus entradas el periódico de monagas": {
    "estado": null,
