@@ -18,11 +18,6 @@
  "inicio": "2026-12-10T14:37:57.572675+00:00",
  "noticias_resumen": [
   {
-   "fuente": "Prensa Oriente",
-   "titulo": "Rawayana en Caracas: pasos, fechas y precios para comprar las entradas - Prensa Oriente",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSDc5ZjN1S3I5c1RtUXpwLUpSMnJzdUJNMjBETWtKYWcwbUN2c0JGcVNhVV9KS0JFVXctakdhbXYxbWhWMUllOU5LYU50eldTeEJ6eFRBNDFkeUhudVJldVE4NTd2WHBaeVR5U2xFYklnWHVDTU1xQUt2TWhWVWxvS2hYSUt3NHRXZG9iLUFVYmhieHlnNEJRem5WVWVET2lwSXV1TjItWW5FWV9y?oc=5"
-  },
-  {
    "fuente": "Arepa Tecnológica",
    "titulo": "Entradas del after de Rawayana: fila virtual, 10 minutos para comprar y máximo 4 por persona - Arepa Tecnológica",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUm9qY2diOWFVdXFLTlh6UlRfbEVFQ05fS05udThIR29BRU5iQm5yVy1YNFlrcWFQRWdLRng1S1JvUnNuWnZjSTZySXVVenZORF8zM0kxaU1xN2UtQ0NBNFAzNG9OMlNaeTdYbmlPaWlRU3hGclNyeTVhRVpIQ3hEQldlaTI?oc=5"
@@ -66,6 +61,11 @@
    "fuente": "El Estímulo",
    "titulo": "Rawayana en Caracas: este es el paso a paso para comprar los boletos - El Estímulo",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1NhU3RBMVhNa2EtNG1fXzVKbWlzTFNPekViMDNNd05nNTlwZjdFVnVqZDcwVDMxNTFiZGVWbnFsT3hScTZyTnFEVm9VTzRVQ0JTdVk4Y1pHWU5ZY1pWbm9HZkVuYkhINGV4ZzdDeHNWVHFyYmpoeE8yMkxYeTJLOA?oc=5"
+  },
+  {
+   "fuente": "La Prensa de Monagas",
+   "titulo": "Solo cuatro boletos por persona se podrán comprar para concierto de Rawayana - La Prensa de Monagas",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQm85Ui1GYXFnVmJlVmJ6SHV5MUdXeDdhbTBvR05wdkpBbTVmNzFwaGFHTDluRzNkazhLZlNEZ1AyendlZFdZT0tpYWtURFJNcmNDMVJvci12a2JYZ21WcnFWNTBqUFBxaG11ekhsbFo0SHpOSWQ4enFIZHd4N1FncUFjMUlTZFBzcElCM0dadjJQaUxjYUJ1VG5nWXpObTFFeTVjeEhJZzMycGM?oc=5"
   }
  ],
  "pendiente": null,
@@ -601,6 +601,13 @@
    "t": "2026-12-10T17:19:49.223749+00:00",
    "titulo": "Revelan los precios oficiales para los conciertos de Rawayana en Caracas - Notitarde",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmQzOWlsU2tIM2xyc252T3BqVUYxSnlnY25XSlkzRDRCMDdLRmRMLWpna0I4cmY4TGJ3dThaUHdJZzFkaG1YZkcySmZxb0VHNE5WYmNRTWlFQWhoTDlYWlF2dy1SWTRVZHNka0JaS2JleTNKSTNDRU8yU3hVZUdFTjlTUDhjV250SWdQZy1obzN5QVJZbTJjNkNNX0lMdWhtaFVMbjJ5SXNlNTRzbkZwZm9yRkdoT0lDMlBkeEpR?oc=5"
+  },
+  "rss:solo cuatro boletos por persona se podrán comprar para concierto de rawayana la prensa de ": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-16T20:13:13.912859+00:00",
+   "titulo": "Solo cuatro boletos por persona se podrán comprar para concierto de Rawayana - La Prensa de Monagas",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQm85Ui1GYXFnVmJlVmJ6SHV5MUdXeDdhbTBvR05wdkpBbTVmNzFwaGFHTDluRzNkazhLZlNEZ1AyendlZFdZT0tpYWtURFJNcmNDMVJvci12a2JYZ21WcnFWNTBqUFBxaG11ekhsbFo0SHpOSWQ4enFIZHd4N1FncUFjMUlTZFBzcElCM0dadjJQaUxjYUJ1VG5nWXpObTFFeTVjeEhJZzMycGM?oc=5"
   },
   "wp:Banesco:nota-de-prensa:58738": {
    "estado": null,
