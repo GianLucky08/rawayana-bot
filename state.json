@@ -41,6 +41,11 @@
    "fuente": "Noticia al Dia",
    "titulo": "Conoce los detalles para comprar entradas a los conciertos de Rawayana en Caracas: Máximo cuatro boletos por persona - Noticia al Dia",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYkhVekRRUDlScVF3VDV4TGpsSHYxN3BoS2xEbXl2SW81MEhKRDhLazc4a0lUZDJxZlFVdVhaT3hvem82ZExMcHNwSmhWUmNpbFBOSmlIRjRBblZ5Q2duQzJfaXIwQ1FZTFFib1JPT2tZcndvNl9fSVc5aThKQU16U0t4WUFhNFRla29CaUxqOVRxXzNnZmRhOGR2ODJrYVRxYWFFQ01GNHktdkVjT0dwY1ItS2tKNDJKdVVrLUZ0UUUxQ2pGLWhIdXhfcXFqcjROeWhKQVdERlZ4cmFmcXZLUQ?oc=5"
+  },
+  {
+   "fuente": "Venezuela Informa Hoy",
+   "titulo": "Revelan cómo será el proceso para comprar entradas para conciertos de Rawayana +VIDEO - Venezuela Informa Hoy",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOVA3LXlOcG1YTDRtTmp6Q1M4Vm8zMFdGcEhCeVhHMW51blpuTUo1ckxGblZoTnJNOFB1UDBGbWJyQ0Fxb2x2VHNjX1FhQzB4NjR3WlFDWVlVYmVCUHZreUtSbjNWN1VMRHg2b1BHbkRKbFNFZGdIQTN6V205MjZvbTJVeDBScC1zaVFzMnd0eDFERDlwdWFwSjdLXzBtUmZxUC1lZ0t3T3hSa3JxNmlMbWRwSjJtdmJL0gG-AUFVX3lxTE1VS0ZibUhIdFJ3WWRFRnQ1VzFaNjV4dTB4OWIwWkpQbFZQNjlTRVRPRmNSd0otU2JaMUE5ZHJjajZONFdiQ1NJVnNpeGxtSWxSb19XOXhReTVFZEV4VGpFalNZejBTVUhDR1YweWx3aTZMLXpoaFhTdDlHX19fZ2lDQ1hqVXhreTE2VHNRNm1Hai1zdjBIcVpJTzUwWmhfOG1kdVhrTVNralpldWpGNXppTlpaTXhPRlFMTXo1dXc?oc=5"
   }
  ],
  "pendiente": {
@@ -91,8 +96,8 @@
    "nombre": "dondeeselafter.com/tour"
   },
   "gnews_0": {
-   "error": "HTTP 429",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Google News #1"
   },
   "gnews_1": {
@@ -240,7 +245,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 29,
+ "ultimo_ok": 30,
  "ultimo_resumen": "2026-12-15",
  "ultimo_total": 34,
  "vistos": {
@@ -530,6 +535,13 @@
    "t": "2026-12-14T19:29:04.768458+00:00",
    "titulo": "Reembolsarán entradas a quienes no pudieron ingresar al concierto de Rawayana - CR Hoy",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjgxbVZGck5Wc3ROZDFwSFlldXNINDdJSDZ2UzJoVkVYMVlfZTRJUzE0bGVnQWdoSGNZV2h3MndzT2Ntc2hVaWlrM2ZQVE1QYWJKM09MMjU3bzBZeTVqYWdQeUJXdXpfcnhBX1FJdWhBMG5wYkl5Vjh2UFB0UnZQVldWOTZkS19BU0g2M0ZhYVFuYWhXNWVCUUJ6VTBoYXE4Z2N0d3hwUFNWTEJqQ1Q3X3lBWkRwUjlrZmstSkRkbFl5OHIzYlJV?oc=5"
+  },
+  "rss:revelan cómo será el proceso para comprar entradas para conciertos de rawayana video venez": {
+   "estado": null,
+   "nivel": "resumen",
+   "t": "2026-12-16T14:09:33.480109+00:00",
+   "titulo": "Revelan cómo será el proceso para comprar entradas para conciertos de Rawayana +VIDEO - Venezuela Informa Hoy",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOVA3LXlOcG1YTDRtTmp6Q1M4Vm8zMFdGcEhCeVhHMW51blpuTUo1ckxGblZoTnJNOFB1UDBGbWJyQ0Fxb2x2VHNjX1FhQzB4NjR3WlFDWVlVYmVCUHZreUtSbjNWN1VMRHg2b1BHbkRKbFNFZGdIQTN6V205MjZvbTJVeDBScC1zaVFzMnd0eDFERDlwdWFwSjdLXzBtUmZxUC1lZ0t3T3hSa3JxNmlMbWRwSjJtdmJL0gG-AUFVX3lxTE1VS0ZibUhIdFJ3WWRFRnQ1VzFaNjV4dTB4OWIwWkpQbFZQNjlTRVRPRmNSd0otU2JaMUE5ZHJjajZONFdiQ1NJVnNpeGxtSWxSb19XOXhReTVFZEV4VGpFalNZejBTVUhDR1YweWx3aTZMLXpoaFhTdDlHX19fZ2lDQ1hqVXhreTE2VHNRNm1Hai1zdjBIcVpJTzUwWmhfOG1kdVhrTVNralpldWpGNXppTlpaTXhPRlFMTXo1dXc?oc=5"
   },
   "rss:revelan los precios oficiales para los conciertos de rawayana en caracas notitarde": {
    "estado": null,
