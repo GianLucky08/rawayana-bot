@@ -96,8 +96,8 @@
    "nombre": "Google News #3"
   },
   "gnews_3": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #4"
   },
   "liveri_home": {
@@ -158,8 +158,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": "HTTP 502",
-   "fallos": 4,
+   "error": null,
+   "fallos": 0,
    "nombre": "Últimas Noticias"
   },
   "seated": {
