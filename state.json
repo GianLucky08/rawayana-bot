@@ -91,8 +91,8 @@
    "nombre": "Google News #2"
   },
   "gnews_2": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #3"
   },
   "gnews_3": {
@@ -158,8 +158,8 @@
    "nombre": "Meridiano"
   },
   "rss_Últimas Noticias": {
-   "error": "HTTP 502",
-   "fallos": 3,
+   "error": null,
+   "fallos": 0,
    "nombre": "Últimas Noticias"
   },
   "seated": {
