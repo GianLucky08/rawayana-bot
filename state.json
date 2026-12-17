@@ -72,8 +72,8 @@
    "nombre": "Google News #2"
   },
   "gnews_2": {
-   "error": null,
-   "fallos": 0,
+   "error": "HTTP 429",
+   "fallos": 1,
    "nombre": "Google News #3"
   },
   "gnews_3": {
@@ -119,7 +119,7 @@
   },
   "rss_El Pitazo": {
    "error": "bloqueado por Cloudflare",
-   "fallos": 5,
+   "fallos": 6,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
@@ -140,7 +140,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 202",
-   "fallos": 5,
+   "fallos": 6,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 29,
+ "ultimo_ok": 28,
  "ultimo_resumen": "2026-12-16",
  "ultimo_total": 34,
  "vistos": {
