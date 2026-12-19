@@ -140,7 +140,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 502",
-   "fallos": 3,
+   "fallos": 4,
    "nombre": "Últimas Noticias"
   },
   "seated": {
@@ -195,8 +195,8 @@
    "nombre": "Ticketmundo (portada)"
   },
   "ticketplate_api": {
-   "error": "HTTP 502",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Ticketplate (eventos)"
   },
   "ticketplate_home": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 29,
+ "ultimo_ok": 30,
  "ultimo_resumen": "2026-12-18",
  "ultimo_total": 34,
  "vistos": {
