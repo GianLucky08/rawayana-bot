@@ -118,8 +118,8 @@
    "nombre": "El Diario"
   },
   "rss_El Pitazo": {
-   "error": "HTTP 502",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "El Pitazo"
   },
   "rss_El Universal": {
@@ -129,8 +129,8 @@
    "nombre": "El Universal"
   },
   "rss_La Patilla": {
-   "error": null,
-   "fallos": 0,
+   "error": "bloqueado por Cloudflare",
+   "fallos": 1,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -140,7 +140,7 @@
   },
   "rss_Últimas Noticias": {
    "error": "HTTP 502",
-   "fallos": 4,
+   "fallos": 5,
    "nombre": "Últimas Noticias"
   },
   "seated": {
