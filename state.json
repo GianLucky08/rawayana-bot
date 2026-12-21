@@ -72,8 +72,8 @@
    "nombre": "Google News #2"
   },
   "gnews_2": {
-   "error": "HTTP 429",
-   "fallos": 1,
+   "error": null,
+   "fallos": 0,
    "nombre": "Google News #3"
   },
   "gnews_3": {
@@ -130,7 +130,7 @@
   },
   "rss_La Patilla": {
    "error": "bloqueado por Cloudflare",
-   "fallos": 3,
+   "fallos": 4,
    "nombre": "La Patilla"
   },
   "rss_Meridiano": {
@@ -211,7 +211,7 @@
   }
  },
  "tg_offset": 280918109,
- "ultimo_ok": 29,
+ "ultimo_ok": 30,
  "ultimo_resumen": "2026-12-20",
  "ultimo_total": 34,
  "vistos": {
